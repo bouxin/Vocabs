@@ -7113,6 +7113,716 @@ cheaply|adverb|at low cost|The parts can be made cheaply abroad.|The firm bought
 enrich|verb|to improve or make wealthier|The scheme enriched intermediaries, not savers.|The data enrich the official statistics.
 prop|verb|to support something that would otherwise fail|Subsidies propped up the industry for years.|Reserves propped up the balance sheet.
 depositor|noun|someone who keeps money in a bank|Depositors withdrew funds after the rumour.|Depositor protection covers the first 85,000.
+#deck NGSL
+clinical|adjective||Clinical trials began in 2019.|She took a clinical view of the figures.
+eastern|adjective||The eastern districts flood first.|Eastern markets recovered faster.
+forecast|noun||The forecast proved far too optimistic.|The weather forecast closed the airport.
+segment|noun||The firm serves a narrow segment of the market.|Each segment was analysed separately.
+custom|noun||It is the custom to give a month's notice.|Local custom governed the tenancy.
+adapt|verb||The scale was adapted for children.|Firms adapt slowly to new rules.
+sand|noun||Sand blocked the drainage channel.|The beach lost its sand to erosion.
+cap|noun||A cap was placed on bonuses.|He wore a cap against the sun.
+prompt|adjective||Prompt payment earns a discount.|Her prompt reply settled the matter.
+charm|noun||The town has a certain charm.|Charm is no substitute for competence.
+react|verb||Markets reacted within seconds.|The metal reacts with acid.
+lecture|noun||The lecture lasted an hour.|She gave a lecture on the reform.
+venture|noun||The joint venture failed after two years.|It was a risky venture from the start.
+compound|noun||The compound was banned in 2004.|The firm moved to a secure compound.
+rescue|verb||The bank was rescued with public money.|Volunteers rescued what they could from the flood.
+mess|noun||The accounts were in a mess.|She inherited a department in a mess.
+preference|noun||Please indicate your preference on the form.|Consumer preferences shifted to cheaper brands.
+comprehensive|adjective||A comprehensive review was commissioned.|The country has a comprehensive welfare system.
+incentive|noun||There is little incentive to report errors.|Tax incentives attracted firms to the region.
+league|noun||The team was promoted to the top league.|The two firms are not in the same league.
+dialog|noun||The dialog between the two sides broke down.|A dialog box appeared on the screen.
+cream|noun||Add cream to the sauce.|The firm attracted the cream of the graduates.
+rapid|adjective||Rapid expansion strained the infrastructure.|There was a rapid fall in orders.
+cancel|verb||The flight was cancelled by fog.|The two effects cancel out.
+regret|verb||She regretted not asking earlier.|The board regretted the decision within a year.
+dismiss|verb||The tribunal dismissed the claim.|Two staff were dismissed for misconduct.
+margin|noun||Margins were squeezed by the price war.|The result was within the margin of error.
+beneath|preposition||The cable runs beneath the road.|Beneath the summary lies a messier picture.
+opponent|noun||Opponents of the scheme were vocal.|She faced a strong opponent in the final.
+resist|verb||Managers resisted the change.|The material resists corrosion.
+capability|noun||The team lacks the capability to rebuild it.|Military capability was reduced.
+absolute|adjective||Client confidentiality is absolute.|In absolute terms the fall is small.
+correspond|verb||The figures correspond to last year's return.|The two accounts do not correspond.
+stroke|noun||He suffered a stroke in 2019.|It was a stroke of luck that she noticed.
+dare|verb||No one dared question the figures.|She dared to publish before the review.
+barrier|noun||Cost is the main barrier to entry.|A barrier was erected across the entrance.
+rid|verb||The firm got rid of its loss-making arm.|She rid the files of duplicates.
+divorce|noun||Divorce rates fell slightly.|The scheme divorces pay from performance.
+ruin|verb||The frost ruined the crop.|One error ruined an otherwise sound report.
+bury|verb||The caveat was buried in a footnote.|The cable was buried under the road.
+counsel|noun||Counsel advised against settling.|She sought counsel before resigning.
+tendency|noun||There is a tendency to publish positive results.|Prices show a tendency to rise before elections.
+frequent|adjective||Frequent checks caught the fault early.|She is a frequent visitor to the archive.
+motor|noun||The motor burned out after a year.|Motor insurance premiums rose.
+survival|noun||The firm's survival depended on refinancing.|Survival rates improved after the change.
+counter|noun||She paid at the counter.|The argument runs counter to the evidence.
+possess|verb||The firm possesses no records from before 1950.|She possesses an unusual range of skills.
+permission|noun||Permission must be obtained in writing.|Planning permission was refused.
+valley|noun||The valley flooded twice last winter.|Industry left the valley in the 1980s.
+float|verb||The currency was allowed to float.|The company floated on the exchange in 1998.
+mad|adjective||It would be mad to publish without checking.|Staff were mad about the way it was handled.
+greatly|adverb||The index greatly improves the book.|Practice varies greatly between regions.
+visible|adjective||The effect becomes visible after six months.|The repair is visible from the road.
+electric|adjective||Electric vehicles took a tenth of the market.|An electric fault caused the fire.
+impressive|adjective||The growth figures are impressive.|It was an impressive piece of analysis.
+evolution|noun||The evolution of the term is traced in Chapter 2.|Evolution operates over much longer periods.
+awareness|noun||Public awareness of the scheme remained low.|Awareness campaigns rarely change behaviour.
+violent|adjective||The protest turned violent.|There was a violent swing in the exchange rate.
+slave|noun||The plantation relied on slave labour.|She was a slave to the schedule.
+wealthy|adjective||Wealthy households gained most from the change.|The region grew wealthy on textiles.
+architecture|noun||The architecture of the system is modular.|Victorian architecture dominates the centre.
+acceptable|adjective||The explanation is not acceptable.|An acceptable level of risk was agreed.
+journal|noun||The findings appeared in a leading journal.|She kept a journal of the fieldwork.
+coal|noun||Coal supplied most of the power until 1990.|The coal mine closed in 1985.
+measurement|noun||Accurate measurement requires calibration.|Measurements were taken at ten points.
+random|adjective||A random sample of 400 was drawn.|The errors look random rather than systematic.
+successfully|adverb||The firm successfully defended the claim.|She successfully completed the course.
+depress|verb||The levy depressed demand for a year.|The news depressed the whole department.
+illustration|noun||Figure 2 is a clear illustration.|The book has forty illustrations.
+burst|verb||The pipe burst in the frost.|The bubble burst in 2008.
+privilege|noun||Access to the archive is a privilege.|Legal privilege protects the advice.
+buyer|noun||The buyer withdrew at the last minute.|Buyers outnumbered sellers all morning.
+mutual|adjective||The arrangement depends on mutual trust.|Mutual recognition of qualifications was agreed.
+rail|noun||Rail freight has declined steadily.|She gripped the rail on the stairs.
+motivate|verb||Pay alone does not motivate staff.|The findings motivated a second study.
+laboratory|noun||The samples were sent to the laboratory.|Laboratory conditions rarely match the field.
+mortgage|noun||Mortgage rates rose for the fifth month.|She paid off the mortgage early.
+promotion|noun||Promotion is supposed to be on merit.|The promotion ran for three weeks.
+passion|noun||She has a real passion for the subject.|The debate was conducted with some passion.
+champion|noun||She was a champion of open data.|The team became champions in 1974.
+fulfill|verb||The state failed to fulfill its obligations.|The role did not fulfill her expectations.
+dust|noun||Dust covered the unopened files.|The dispute settled once the dust cleared.
+dedicate|verb||She dedicated a decade to the archive.|Half the budget is dedicated to research.
+roughly|adverb||The two estimates are roughly equal.|Roughly half the seats were empty.
+skirt|noun||The skirt was part of the uniform.|The road skirts the edge of the field.
+province|noun||The province sets its own tax rate.|That falls outside my province.
+march|verb||Protesters marched to the town hall.|Costs marched steadily upwards.
+evaluation|noun||An independent evaluation was commissioned.|Evaluation of the scheme is still pending.
+compromise|noun||The final text was a compromise.|Neither side would accept a compromise.
+accomplish|verb||Little was accomplished in the first year.|She accomplished the task in half the time.
+weakness|noun||The main weakness is the small sample.|Weakness in demand hit the sector.
+announcement|noun||The announcement came without warning.|Shares fell on the announcement.
+salt|noun||Salt was used to preserve the fish.|Take the figure with a pinch of salt.
+glance|verb||She glanced at the total and moved on.|He glanced over the contract.
+opera|noun||The opera house was restored in 1998.|She sings in a local opera company.
+contest|noun||The contest for the contract was close.|The result was never in contest.
+brush|noun||Clean the surface with a stiff brush.|The firm had a brush with the regulator.
+embarrass|verb||The leak embarrassed the board.|She was embarrassed by the error.
+gallery|noun||The gallery holds modern work.|The public gallery was full.
+genetic|adjective||Genetic variation explains part of the difference.|A genetic test confirmed the diagnosis.
+aggressive|adjective||The firm took an aggressive pricing stance.|Aggressive accounting flattered the profit.
+chest|noun||He complained of chest pain.|The documents were kept in a wooden chest.
+format|noun||Data are supplied in a standard format.|The format of the report was changed.
+literary|adjective||The module compares literary texts with court records.|She writes for a literary magazine.
+govern|verb||The rules govern how data are shared.|The region was governed from the capital.
+embrace|verb||The firm embraced remote working.|She embraced her daughter at the gate.
+praise|verb||Reviewers praised the clarity of the method.|The report praised staff for their response.
+silent|adjective||The regulator remained silent on the point.|The room fell silent.
+pump|verb||Water was pumped from the basement.|The scheme pumped money into the region.
+publisher|noun||The publisher rejected the manuscript.|Academic publishers rely on unpaid reviewers.
+celebration|noun||The celebration marked the centenary.|There was little cause for celebration.
+golf|noun||The golf course was sold for housing.|He plays golf on Saturdays.
+compensation|noun||Compensation was paid to affected households.|Compensation for the delay was refused.
+classical|adjective||Classical theory predicts convergence.|She studied classical music.
+weigh|verb||The sample was weighed before testing.|The board weighed the risks carefully.
+versus|preposition||The case was tenant versus landlord.|It is speed versus accuracy here.
+deficit|noun||The budget deficit widened again.|The pension fund was in deficit.
+modify|verb||The design was modified after the pilot.|The clause was modified at the last minute.
+flash|noun||A flash of light preceded the explosion.|The scheme was a flash in the pan.
+friendship|noun||Their friendship survived the dispute.|The firm values friendship with its suppliers.
+profession|noun||The profession lost status over the period.|She entered the profession at twenty-two.
+literally|adverb||The warehouse was literally empty.|The phrase should not be taken literally.
+equation|noun||The equation is given in the appendix.|Cost is only one part of the equation.
+gesture|noun||The payment was a gesture rather than a remedy.|She made a dismissive gesture.
+entertain|verb||The firm entertains clients at the races.|The board refused to entertain the idea.
+fantastic|adjective||The response was fantastic.|The forecast was frankly fantastic.
+assign|verb||Each trainee is assigned a mentor.|The lease was assigned to a new tenant.
+inflation|noun||Inflation fell to three per cent.|Figures are adjusted for inflation.
+historic|adjective||The ruling was a historic moment.|The building has historic status.
+injure|verb||Two workers were injured at the site.|The delay injured the firm's reputation.
+remote|adjective||The site is remote and hard to supply.|The chance of recovery is remote.
+therapy|noun||Therapy was offered alongside the drug.|She trained as a physical therapist.
+orange|adjective||The leaves turned orange in October.|She wore an orange jacket.
+twist|noun||The case took an unexpected twist.|Give the cap a quarter twist.
+personnel|noun||Personnel costs rose by a tenth.|Trained personnel were in short supply.
+imagination|noun||The scheme caught the public imagination.|It takes imagination to read these records.
+disagree|verb||Economists disagree about the cause.|The two accounts disagree on the timing.
+throat|noun||She had a sore throat all week.|The dispute was at each other's throats within a month.
+insight|noun||Interviews gave real insight into the decisions.|The analysis offers no new insight.
+tackle|verb||The council tackled the backlog first.|The report tackles a difficult question.
+forever|adverb||The records are not kept forever.|The delay seemed to last forever.
+exceed|verb||Costs exceeded the estimate by a third.|Demand exceeded supply all winter.
+expenditure|noun||Public expenditure was cut for seven years.|Capital expenditure was deferred.
+joy|noun||The result was greeted with joy.|There was little joy in the figures.
+pregnant|adjective||Pregnant women were excluded from the trial.|She was pregnant with her second child.
+reliable|adjective||Reliable data on informal work are scarce.|The car is old but reliable.
+gear|noun||The climbing gear was checked first.|The economy shifted into a lower gear.
+click|verb||Click the icon to open the file.|The explanation clicked at once.
+poet|noun||The poet died in 1894.|She is better known as a poet than a critic.
+fortune|noun||He made a fortune in shipping.|By good fortune the records survived.
+ceremony|noun||The award ceremony lasted two hours.|They married in a quiet ceremony.
+pile|noun||A pile of books sat on the desk.|He left his clothes in a pile.
+pig|noun||The farm keeps pigs and chickens.|Pigs are more intelligent than dogs.
+mixture|noun||Pour the mixture into a baking tin.|Her face showed a mixture of hope and fear.
+automatically|adverb||The door closes automatically.|Payment is renewed automatically each year.
+scholar|noun||She is a leading scholar of medieval art.|Scholars still dispute the date of the text.
+psychological|adjective||The injury left psychological scars.|He studies the psychological effects of stress.
+dramatically|adverb||Prices rose dramatically last winter.|The landscape changes dramatically after the pass.
+stake|noun||He drove a wooden stake into the ground.|The tomato plants were tied to stakes.
+creature|noun||Strange creatures live in the deep sea.|She is a creature of habit.
+partnership|noun||The two firms formed a partnership.|The project was built in partnership with the city.
+participation|noun||Participation in the survey was voluntary.|We want greater participation from parents.
+clause|noun||The contract has a confidentiality clause.|A clause in the will protects the children.
+penalty|noun||The penalty for late filing is a fine.|He paid a heavy penalty for the mistake.
+chamber|noun||The heart has four chambers.|The burial chamber was sealed with stone.
+fancy|adjective||They ate at a fancy restaurant.|I do not need anything fancy.
+poetry|noun||She writes poetry in the evenings.|The anthology collects nineteenth-century poetry.
+chat|verb||We chatted about the weather.|He stayed behind to chat with the teacher.
+clothing|noun||Bring warm clothing for the trip.|The charity collects used clothing.
+evolve|verb||The style evolved over many years.|Whales evolved from land animals.
+sake|noun||She moved house for the sake of the children.|For your own sake, get some rest.
+shelf|noun||Put the jar back on the shelf.|The top shelf is out of reach.
+boost|verb||The discount boosted weekend sales.|Praise boosted her confidence.
+tail|noun||The dog wagged its tail.|A long tail helps the cat balance.
+possession|noun||He packed his few possessions.|The painting is now in private possession.
+abortion|noun||The law on abortion was amended.|She wrote about access to abortion.
+curious|adjective||Children are naturally curious.|I was curious about his reasons.
+wooden|adjective||They sat on a wooden bench.|The house has wooden floors.
+boom|verb||Thunder boomed over the valley.|His voice boomed across the hall.
+tale|noun||He told us a tale of shipwreck.|The book collects folk tales.
+democratic|adjective||The country held its first democratic election.|The decision was made by democratic vote.
+maintenance|noun||The lift is closed for maintenance.|Regular maintenance keeps the engine healthy.
+consequently|adverb||The road flooded and consequently we were late.|He trained hard and consequently won.
+pot|noun||Boil the pasta in a large pot.|She keeps herbs in clay pots.
+cow|noun||The cows were brought in for milking.|A herd of cows blocked the lane.
+strengthen|verb||Exercise strengthens the heart.|The treaty strengthened ties between the two states.
+whilst|conjunction||He read whilst waiting for the train.|Whilst I agree in principle, the cost worries me.
+constraint|noun||Time was the main constraint.|We worked within tight budget constraints.
+fold|verb||Fold the paper in half.|She folded the towels and put them away.
+bin|noun||Throw the wrapper in the bin.|Glass goes in the green bin.
+undergo|verb||He will undergo surgery next week.|The building underwent major repairs.
+potentially|adverb||The leak is potentially dangerous.|This is a potentially huge market.
+scope|noun||The survey has a narrow scope.|That question is beyond the scope of this report.
+pretend|verb||The children pretended to be pirates.|She pretended not to hear me.
+diversity|noun||The region is known for its diversity of plants.|The company celebrates diversity in its workforce.
+allege|verb||The report alleges serious misconduct.|He is alleged to have taken the money.
+pride|noun||She spoke with pride about her students.|He takes pride in his work.
+intense|adjective||The heat was intense by noon.|She felt an intense dislike for the place.
+inquiry|noun||He made an inquiry about the vacancy.|A public inquiry was opened into the crash.
+resign|verb||The minister resigned last Friday.|She resigned from the board in protest.
+craft|verb||The bowl was crafted from a single piece of oak.|He crafted the speech with great care.
+strict|adjective||The school has strict rules about lateness.|Strict silence is required in the reading room.
+concrete|noun||The path is made of concrete.|They poured concrete for the foundation.
+shell|noun||The shell of the egg had cracked.|She collected shells on the beach.
+damn|verb||The report damned the whole programme.|History will damn him for that choice.
+distinct|adjective||There are three distinct stages.|The two species are quite distinct.
+humor|noun||The film has a dry humor.|She kept her sense of humor throughout.
+limitation|noun||The study has obvious limitations.|There is no limitation on the number of entries.
+indication|noun||There is no indication of foul play.|Her silence was an indication of doubt.
+stability|noun||The region has enjoyed political stability.|Wide tyres improve stability on gravel.
+wise|adjective||It would be wise to book early.|She gave us wise advice.
+neglect|verb||He neglected his health for years.|Do not neglect the small details.
+compose|verb||Water is composed of hydrogen and oxygen.|The committee is composed of six members.
+jail|noun||He spent two years in jail.|She was released from jail in May.
+shelter|noun||We took shelter under a tree.|The city opened a shelter for the homeless.
+mere|adjective||It cost a mere ten pounds.|The mere thought of it made her laugh.
+carbon|noun||Diamonds are pure carbon.|Trees store carbon in their wood.
+regulate|verb||The agency regulates food safety.|New laws regulate online advertising.
+cheese|noun||The sandwich was filled with cheese.|This region is famous for its cheese.
+trigger|verb||The dust triggered an asthma attack.|The news triggered a fall in share prices.
+pipe|noun||A pipe burst in the kitchen.|Water runs through this pipe to the tank.
+destruction|noun||The storm caused widespread destruction.|The war led to the destruction of the old city.
+guitar|noun||He plays guitar in a band.|She bought a second-hand guitar.
+flag|noun||The flag flew over the town hall.|Each team carried its own flag.
+piano|noun||She practises the piano every morning.|He plays piano by ear.
+magic|noun||The children believed in magic.|He performed card magic at the party.
+mystery|noun||The disappearance remains a mystery.|She reads a mystery every week.
+ski|noun||He waxed his skis before the race.|A broken ski ended her season.
+whisper|verb||She whispered the answer to me.|They whispered so the baby would not wake.
+rear|adjective||Load the cases in the rear compartment.|Use the rear entrance after six.
+menu|noun||The waiter brought the menu.|Fish is not on the menu tonight.
+species|noun||This species is found only on the island.|Several species of bat live in the cave.
+moon|noun||The moon was full last night.|Clouds hid the moon.
+presumably|adverb||He is presumably still at work.|Presumably she knew about the change.
+bless|verb||The priest blessed the fleet.|May you be blessed with good health.
+airline|noun||The airline cancelled our flight.|She works for a budget airline.
+amendment|noun||The amendment was passed by a wide margin.|He proposed a small amendment to the text.
+grandmother|noun||My grandmother taught me to sew.|She lives with her grandmother.
+jury|noun||The jury reached a verdict in two hours.|He was called to serve on a jury.
+cooperation|noun||The rescue required close cooperation.|Thank you for your cooperation.
+civilian|noun||Civilians were evacuated from the town.|The hospital treated soldiers and civilians alike.
+composition|noun||The composition of the soil was tested.|He studied the composition of the committee.
+coin|noun||She dropped a coin in the slot.|He collects old coins.
+regardless|adverb||The match went ahead regardless.|She pressed on regardless of the rain.
+scan|verb||He scanned the page for her name.|She scanned the crowd for a familiar face.
+bunch|noun||He bought a bunch of flowers.|A bunch of keys hung by the door.
+racial|adjective||The law bans racial discrimination.|The report examines racial inequality in housing.
+greet|verb||She greeted us at the door.|He greeted the news with a smile.
+hopefully|adverb||Hopefully the rain will stop by noon.|We will finish today, hopefully.
+sanction|noun||New sanctions were imposed on exports.|The sanctions were lifted after the talks.
+trick|verb||He tricked her into signing the form.|They were tricked out of their savings.
+paragraph|noun||The opening paragraph is too long.|See the third paragraph on page two.
+maker|noun||The car maker opened a new plant.|She is the maker of this fine violin.
+chocolate|noun||He gave her a box of chocolates.|Dark chocolate is less sweet.
+stimulate|verb||Low interest rates stimulate borrowing.|The teacher stimulated their curiosity.
+belt|noun||He tightened his belt a notch.|Fasten your seat belt before takeoff.
+potato|noun||Boil the potatoes for twenty minutes.|She planted potatoes along the fence.
+narrative|noun||The film follows a simple narrative.|Both sides pushed their own narrative.
+tissue|noun||She wiped her eyes with a tissue.|He passed me a box of tissues.
+barely|adverb||She barely slept all night.|The ice was barely thick enough to stand on.
+invent|verb||He invented a machine for sorting coins.|The device was invented in 1876.
+tourism|noun||The island depends on tourism.|Tourism fell sharply that summer.
+pro|noun||He turned pro at nineteen.|Only a pro could make that shot.
+stair|noun||She tripped on the bottom stair.|The top stair creaks.
+hesitate|verb||She hesitated before answering.|Do not hesitate to call me.
+shine|verb||The sun shone all afternoon.|He shone a torch into the cellar.
+motivation|noun||Her motivation was simple curiosity.|Low pay hurts staff motivation.
+romantic|adjective||They had a romantic dinner by the river.|He sent her a romantic letter.
+firmly|adverb||She closed the lid firmly.|He firmly denied the charge.
+interior|noun||The interior of the church is plain.|They redecorated the whole interior.
+stomach|noun||My stomach hurt after lunch.|He lay on his stomach to read.
+nowhere|adverb||The keys were nowhere to be found.|The road led nowhere.
+pray|verb||She prayed for his recovery.|They prayed in silence.
+championship|noun||He won the championship twice.|The championship is held in June.
+servant|noun||The house once had ten servants.|A servant answered the door.
+immigrant|noun||Her parents were immigrants from Poland.|The city welcomed thousands of immigrants.
+excess|noun||Drain off any excess oil.|An excess of salt spoils the dish.
+complexity|noun||The complexity of the system surprised us.|He underestimated the complexity of the task.
+liability|noun||The firm denied any liability for the damage.|Their liabilities exceeded their assets.
+surprisingly|adverb||The test was surprisingly easy.|Surprisingly, nobody complained.
+extract|verb||The dentist extracted two teeth.|Oil is extracted from the seeds.
+implementation|noun||Implementation of the new rules begins in April.|The plan failed at the implementation stage.
+bias|noun||The study showed a clear bias towards older patients.|He admitted a bias against long reports.
+differently|adverb||She sees the problem differently.|Each region taxes fuel differently.
+catalog|noun||He ordered the lamp from a catalog.|The museum published a catalog of the exhibition.
+continuous|adjective||The machine made a continuous hum.|She was in continuous pain for a week.
+golden|adjective||The hills turned golden at sunset.|She wore a golden ring.
+stamp|noun||The letter needs another stamp.|He collects stamps from old colonies.
+guideline|noun||The guidelines were revised last year.|Follow the safety guidelines at all times.
+envelope|noun||She sealed the envelope and posted it.|The cheque came in a plain envelope.
+knife|noun||Cut the bread with a sharp knife.|He put the knife back in the drawer.
+biological|adjective||The lake supports rich biological life.|She studies biological rhythms in birds.
+consume|verb||The engine consumes less fuel at this speed.|They consumed most of the cake.
+luxury|noun||A hot bath is a real luxury.|The hotel offers every luxury.
+weekly|adjective||We hold a weekly meeting on Mondays.|She writes a weekly column.
+wherever|adverb||Sit wherever you like.|He takes the dog wherever he goes.
+bite|verb||The dog bit the postman.|She bit into the apple.
+printer|noun||The printer is out of paper.|He bought a cheap colour printer.
+firstly|adverb||Firstly, let me thank the organisers.|Firstly, the cost is too high.
+anxious|adjective||She was anxious about the result.|He grew anxious as the hours passed.
+adventure|noun||The trip turned into a real adventure.|He wrote about his adventures at sea.
+fence|noun||A low fence surrounds the garden.|The horse jumped the fence.
+exhaust|verb||The search exhausted all our options.|The climb exhausted her.
+attraction|noun||The castle is the town's main attraction.|The museum is a popular attraction.
+ocean|noun||They sailed across the ocean.|The ocean was calm that morning.
+quietly|adverb||She closed the door quietly.|He spoke quietly so the baby slept on.
+castle|noun||The castle stands above the river.|We toured the ruined castle.
+veteran|adjective||She is a veteran reporter of three wars.|A veteran teacher ran the workshop.
+reflection|noun||She saw her reflection in the window.|The lake held the reflection of the hills.
+nerve|noun||The injury damaged a nerve in his wrist.|Pain travels along the nerve to the brain.
+determination|noun||Her determination impressed the judges.|He finished the race through sheer determination.
+altogether|adverb||The bill came to fifty pounds altogether.|That is altogether a different matter.
+fiction|noun||She writes both fiction and essays.|The library keeps fiction on the first floor.
+carpet|noun||A thick carpet covered the stairs.|They rolled up the carpet before painting.
+cluster|verb||Reporters clustered around the entrance.|Small shops cluster near the station.
+confusion|noun||There was confusion about the start time.|His answer only added to the confusion.
+hurry|verb||We hurried to catch the last bus.|Do not hurry; the talk starts at eight.
+logic|noun||I cannot follow the logic of that plan.|Her argument had a simple logic.
+controversial|adjective||The ruling proved deeply controversial.|He wrote a controversial book about the war.
+raw|adjective||Do not eat raw chicken.|The salad is made with raw vegetables.
+grammar|noun||Her grammar is almost perfect.|The book explains English grammar clearly.
+revise|verb||She revised the chapter twice.|We revised our estimate downwards.
+hint|noun||Give me a hint about the answer.|There was a hint of lemon in the sauce.
+hook|noun||Hang your coat on the hook.|The fish slipped off the hook.
+bell|noun||The bell rang at nine.|He pressed the bell twice.
+liquid|noun||Pour the liquid through a strainer.|At that temperature the metal becomes a liquid.
+panic|noun||The alarm caused panic in the corridor.|She fought down a wave of panic.
+uncle|noun||My uncle runs a bakery.|He is staying with his uncle this week.
+rice|noun||Serve the curry with rice.|Rice grows well in this valley.
+slope|noun||The slope is too steep for a bicycle.|Sheep grazed on the lower slopes.
+happiness|noun||Her letter brought us great happiness.|Money alone does not buy happiness.
+genuine|adjective||The signature proved genuine.|She showed genuine concern for him.
+vessel|noun||Pour the mixture into a clean vessel.|Ancient vessels were found in the tomb.
+verb|noun||Underline the verb in each sentence.|This verb takes no object.
+reckon|verb||I reckon it will rain before noon.|He reckoned the cost at two thousand pounds.
+silly|adjective||That was a silly mistake.|Do not be silly about it.
+transportation|noun||Public transportation is cheap here.|The company arranges transportation of goods.
+harbor|noun||Three boats lay in the harbor.|The harbor freezes over in January.
+comedy|noun||The film is a gentle comedy.|She prefers comedy to drama.
+chase|verb||The dog chased the ball.|Police chased the car for two miles.
+storage|noun||We put the boxes in storage.|The attic is used for storage.
+universe|noun||The universe is still expanding.|Astronomers map distant parts of the universe.
+horrible|adjective||The weather was horrible all week.|He has a horrible temper.
+sheep|noun||The sheep were moved to higher ground.|He keeps two hundred sheep.
+lover|noun||She is a lover of old maps.|He is a great lover of jazz.
+rat|noun||A rat ran across the yard.|Rats had got into the grain store.
+portrait|noun||Her portrait hangs in the hall.|He painted a portrait of his mother.
+innocent|adjective||The jury found him innocent.|She insisted she was innocent of the charge.
+substitute|noun||Use honey as a substitute for sugar.|There is no substitute for practice.
+supplement|noun||The magazine includes a travel supplement.|She takes an iron supplement daily.
+adjustment|noun||A small adjustment fixed the noise.|The seat needs an adjustment for height.
+reasonably|adverb||He behaved reasonably under pressure.|The price seemed reasonably fair.
+filter|noun||Change the water filter every month.|Dust had blocked the air filter.
+flexible|adjective||The hours are flexible.|The tube is flexible enough to bend.
+abstract|adjective||Justice is an abstract idea.|He prefers abstract art.
+tent|noun||We pitched the tent beside the stream.|Rain leaked through the tent.
+precise|adjective||I need the precise figure.|At that precise moment the lights failed.
+distant|adjective||Distant hills rose behind the town.|They heard a distant engine.
+stranger|noun||A stranger asked me for directions.|She is no stranger to hard work.
+shade|noun||We sat in the shade of an oak.|The garden has little shade at noon.
+grain|noun||The grain is stored in silos.|A single grain of rice stuck to the spoon.
+situate|verb||The hotel is situated near the lake.|The office was situated on the top floor.
+summarize|verb||Please summarize the report in a page.|Let me summarize the main points.
+leap|verb||The cat leapt onto the wall.|He leapt across the ditch.
+snap|verb||The branch snapped under his weight.|The thread snapped as she pulled it.
+probability|noun||The probability of rain is low.|He calculated the probability of error.
+leather|noun||The chair is covered in leather.|She bought a leather belt.
+uncertainty|noun||There is uncertainty about the funding.|Uncertainty about jobs worried the staff.
+swear|verb||He swore to tell the truth.|She swore she would never return.
+refugee|noun||The camp houses ten thousand refugees.|He arrived as a refugee in 1946.
+shore|noun||Waves broke along the shore.|They walked back to the shore.
+monthly|adjective||She pays a monthly fee.|The club holds a monthly dinner.
+comprise|verb||The team comprises eight engineers.|The book comprises twelve essays.
+stir|verb||Stir the soup gently.|She stirred sugar into her tea.
+excitement|noun||There was great excitement before the match.|The news caused real excitement.
+sigh|verb||She sighed and put down the letter.|He sighed at the length of the queue.
+pregnancy|noun||She felt tired early in the pregnancy.|The clinic monitors pregnancy closely.
+experimental|adjective||The treatment is still experimental.|They tried an experimental design.
+institutional|adjective||The reform required institutional change.|The grant came from institutional funds.
+slice|noun||He cut a slice of bread.|She ate one slice of cake.
+wander|verb||We wandered through the old town.|His attention wandered during the talk.
+empire|noun||The empire collapsed within a decade.|Rome ruled a vast empire.
+subsequently|adverb||The charges were subsequently dropped.|He subsequently moved to Canada.
+gentle|adjective||She has a gentle manner with patients.|A gentle breeze crossed the field.
+attendance|noun||Attendance was poor on Monday.|Attendance at lectures is required.
+ownership|noun||Ownership of the land is disputed.|Home ownership rose sharply.
+qualification|noun||She has a teaching qualification.|No formal qualification is needed.
+suspend|verb||Play was suspended because of rain.|The service was suspended for a week.
+functional|adjective||The kitchen is plain but functional.|The design is purely functional.
+voluntary|adjective||Attendance is entirely voluntary.|She does voluntary work at the library.
+pale|adjective||The walls are pale green.|He looked pale after the flight.
+stain|verb||Red wine stained the cloth.|The ink stained his fingers.
+athlete|noun||She trained as a long-distance athlete.|The athletes warmed up on the track.
+organic|adjective||They sell organic vegetables.|The farm went organic in 2003.
+tongue|noun||He burnt his tongue on the soup.|The dog licked her hand with its tongue.
+server|noun||The server brought our drinks.|A server took the order at the table.
+structural|adjective||The survey found structural damage.|Structural repairs will take months.
+website|noun||The timetable is on the website.|She built the company website.
+fool|noun||Only a fool would pay that much.|He felt like a fool afterwards.
+alongside|preposition||She worked alongside two engineers.|The boat drew up alongside the pier.
+unite|verb||The crisis united the village.|The two parties united behind one leader.
+gently|adverb||He closed the lid gently.|Stir the sauce gently.
+compute|verb||The program computes the total for you.|She computed the interest by hand.
+wipe|verb||Wipe the table before you set it.|He wiped his glasses on his sleeve.
+weird|adjective||A weird noise came from the pipes.|It felt weird to be back.
+gaze|noun||She avoided his gaze.|His gaze returned to the window.
+fade|verb||The curtains had faded in the sun.|The noise faded as we walked away.
+cough|verb||He coughed through the whole lecture.|She coughed to clear her throat.
+hypothesis|noun||The data supports her hypothesis.|We tested the hypothesis twice.
+royal|adjective||The royal visit lasted two days.|They stayed at a royal palace.
+theoretical|adjective||The risk is purely theoretical.|He prefers theoretical physics.
+curtain|noun||She drew the curtain across the window.|A heavy curtain kept out the draught.
+mayor|noun||The mayor opened the new bridge.|She was elected mayor last spring.
+darkness|noun||Darkness fell before we reached camp.|He waited in complete darkness.
+aunt|noun||My aunt lives in Leeds.|She was raised by an aunt.
+tournament|noun||He reached the final of the tournament.|The tournament runs for ten days.
+registration|noun||Registration closes on Friday.|Bring your registration form with you.
+fragment|noun||A fragment of glass cut her foot.|Only fragments of the letter survive.
+listener|noun||She is a patient listener.|The programme has two million listeners.
+immigration|noun||Immigration rules were tightened.|He queued at immigration for an hour.
+tender|adjective||She gave him a tender look.|The meat was tender and juicy.
+density|noun||The city has a high population density.|Lead has a greater density than iron.
+ugly|adjective||The new building is frankly ugly.|An ugly scar ran down his arm.
+module|noun||The course has six modules.|Each module can be replaced separately.
+faithfully|adverb||He served the company faithfully for thirty years.|She faithfully recorded every detail.
+autumn|noun||The leaves turn in autumn.|We plant bulbs in autumn.
+cheek|noun||A tear ran down her cheek.|He kissed her on the cheek.
+attachment|noun||She formed a strong attachment to the dog.|His attachment to the place never faded.
+holder|noun||Ticket holders may enter early.|The holder of the record is a Kenyan runner.
+solar|adjective||The roof carries solar panels.|Solar power now runs the pump.
+grin|verb||He grinned at the news.|She grinned and shook my hand.
+rose|noun||He gave her a single red rose.|The roses bloom in June.
+noun|noun||Circle every noun in the passage.|This noun has an irregular plural.
+fortunate|adjective||We were fortunate with the weather.|He is fortunate to have such friends.
+alright|adjective||The meal was alright, nothing special.|Are you alright after the fall?
+lazy|adjective||He is too lazy to cook.|It was a lazy Sunday afternoon.
+hello|interjection||She said hello and sat down.|Hello, is anyone there?
+hunger|noun||Hunger drove them to the village.|The charity fights hunger in the region.
+insure|verb||We insured the house against flood.|He insured the car for a year.
+ashamed|adjective||She was ashamed of her outburst.|He felt ashamed for doubting her.
+found|verb||The school was founded in 1860.|They founded the company together.
+blog|noun||She keeps a blog about gardening.|He posted the recipe on his blog.
+thirst|noun||The walk gave us a terrible thirst.|Cold water quenched his thirst.
+#deck BSL
+cargo|noun|goods carried by a ship, aircraft or lorry|The ship unloaded its cargo at Rotterdam.|Air cargo volumes fell in the first quarter.
+clout|noun|influence or power to get results, especially in business or politics|The union still has real clout with management.|A large shareholder carries clout at the annual meeting.
+thumb|noun|the short thick digit of the hand; a rough rule of thumb is an approximate guide|As a rule of thumb, allow three months for approval.|He gave the proposal the thumbs up.
+mall|noun|a large enclosed shopping centre|The mall lost two anchor tenants this year.|Footfall at the mall rose over the holidays.
+authorization|noun|official permission to act or spend|Payments above that figure need board authorization.|She obtained written authorization for the transfer.
+faculty|noun|a department or the teaching staff of a university; a natural ability|He joined the business faculty in 2019.|The faculty voted to revise the curriculum.
+decree|noun|an official order issued by a government or court|The tariff was imposed by presidential decree.|A court decree dissolved the partnership.
+collectively|adverb|as a group rather than individually|The partners are collectively liable for the debt.|Collectively the funds hold a third of the shares.
+conspiracy|noun|a secret agreement between people to do something unlawful|They were charged with conspiracy to fix prices.|The suit alleges a conspiracy to exclude rivals.
+dioxide|noun|a compound with two oxygen atoms per molecule, as in carbon dioxide|The plant cut carbon dioxide emissions by a fifth.|Sulphur dioxide levels exceeded the limit.
+enhancement|noun|an improvement that adds value or quality|The upgrade is a modest enhancement to the platform.|Shareholders welcomed the yield enhancement.
+decentralize|verb|to move decision-making away from a single central authority|The group decentralized purchasing to each region.|They decentralized the sales organization last year.
+explode|verb|to blow apart violently; to grow very suddenly|Demand for the service exploded after the launch.|A gas main exploded near the depot.
+pensioner|noun|a person who receives a pension|The scheme pays 40,000 pensioners each month.|Rising prices hit pensioners hardest.
+unauthorize|verb|to withdraw official permission previously given|The bank unauthorized the card after the breach.|Any unauthorized copy must be destroyed.
+pin|verb|to fasten or hold something in place; to fix blame or hope on something|They pinned the delay on the supplier.|He pinned his hopes on the new contract.
+aluminum|noun|a light silvery metal widely used in industry|Aluminum prices climbed on supply fears.|The cans are made from recycled aluminum.
+presume|verb|to suppose something is true without proof|We presume the offer still stands.|The auditor presumed the business would continue trading.
+prudent|adjective|careful and sensible, avoiding unnecessary risk|It is prudent to hold a cash reserve.|A prudent investor diversifies.
+dispatch|verb|to send goods or a message to a destination|The order was dispatched on Tuesday.|We dispatch stock within two working days.
+spill|verb|to let liquid run out of a container by accident|A tanker spilled oil into the harbour.|She spilled coffee over the contract.
+census|noun|an official count of a population or stock|The census showed a fall in rural households.|A stock census is taken every December.
+vow|verb|to promise something solemnly|The chairman vowed to restore the dividend.|He vowed never to borrow again.
+ineffective|adjective|failing to produce the intended result|The advertising proved ineffective.|Existing controls were ineffective against fraud.
+adequately|adverb|sufficiently well for the purpose|The risk is adequately covered by insurance.|Staff were not adequately trained.
+prosper|verb|to succeed and grow financially strong|The firm prospered under the new owner.|Small suppliers prospered alongside the plant.
+devastate|verb|to destroy or damage something severely|The flood devastated the supply chain.|The recall devastated the brand.
+testimony|noun|a formal statement of evidence, often given under oath|Her testimony lasted three days.|The testimony contradicted the written record.
+manipulation|noun|controlling something unfairly or dishonestly for advantage|They were fined for market manipulation.|The report alleges manipulation of the accounts.
+cooperative|noun|a business owned and run jointly by its members|The farmers formed a marketing cooperative.|The cooperative shares profits among growers.
+streamline|verb|to make a process simpler and more efficient|We streamlined approval from six steps to two.|The merger streamlined back-office work.
+rigid|adjective|not able to be changed or bent; inflexible|The pay structure is too rigid.|Rigid quotas discouraged the sales team.
+tenure|noun|the period for which an office or property is held|During his tenure revenues doubled.|She holds the land on a long tenure.
+milestone|noun|an important point of progress in a project|Payment is released at each milestone.|Reaching a million users was a milestone.
+optimum|adjective|best or most favourable for the purpose|The plant runs at optimum capacity.|They sought the optimum mix of debt and equity.
+subsection|noun|a numbered division within a section of a document|See subsection 4(b) of the agreement.|The clause was added as a new subsection.
+excellence|noun|the quality of being outstandingly good|The award recognises excellence in service.|They built a centre of excellence in Dublin.
+thoroughly|adverb|completely and carefully|The accounts were thoroughly audited.|Test the system thoroughly before launch.
+dose|noun|a measured amount, especially of medicine|The drug is sold in single doses.|Each tablet carries a 500 mg dose.
+formulation|noun|the way something is composed or expressed|The new formulation lasts twice as long.|He objected to the formulation of the clause.
+exert|verb|to apply force, influence or effort|Suppliers exert pressure on margins.|She exerted real influence over the board.
+expectancy|noun|the amount or length of something expected, as in life expectancy|Life expectancy rose by three years.|The policy is priced on life expectancy tables.
+syndicate|noun|a group of firms or investors acting together|A syndicate of banks arranged the loan.|The syndicate bid jointly for the licence.
+discontinue|verb|to stop making or offering something|The company discontinued the smaller model.|Support for the old version was discontinued.
+unfavorable|adjective|not advantageous; likely to cause loss or disadvantage|Exchange rates were unfavorable all year.|The auditor issued an unfavorable opinion.
+proprietorship|noun|a business owned and run by one person|He registered the shop as a sole proprietorship.|A proprietorship pays tax through the owner.
+franc|noun|the former currency of France and Belgium, still used in Switzerland|The invoice was settled in Swiss francs.|The franc strengthened against the euro.
+policyholder|noun|a person or firm that owns an insurance policy|Policyholders will receive a rebate.|The insurer wrote to every policyholder.
+sustainability|noun|the ability to continue without exhausting resources|The report covers sustainability and emissions.|Investors question the sustainability of the dividend.
+supervisory|adjective|relating to oversight or management of others|She sits on the supervisory board.|The role carries supervisory duties.
+brochure|noun|a small printed booklet advertising a product or service|The brochure lists every model and price.|We printed 5,000 brochures for the fair.
+sheer|adjective|complete and nothing else; very steep|The delay was sheer bad luck.|The sheer scale of the order surprised us.
+electorate|noun|all the people entitled to vote|The electorate rejected the tax rise.|Half the electorate stayed at home.
+realization|noun|the act of turning an asset into cash, or of achieving something|Realization of the property took two years.|The realization of the plan cost millions.
+neo|prefix|new or revived, as in neoclassical or neoliberal|Neo-liberal reforms opened the market.|The building is neo-gothic in style.
+reinvestment|noun|putting profits back into a business or fund|The plan allows automatic reinvestment of dividends.|Reinvestment of earnings funded the expansion.
+clue|noun|a piece of information that helps solve a problem|The trading pattern gave us a clue.|Sales data offered no clue about the drop.
+scratch|verb|to mark a surface with something sharp; to cancel a plan|The casing was scratched in transit.|They scratched the launch at the last minute.
+dissent|noun|disagreement with an official or majority view|Two directors recorded their dissent.|The vote passed without dissent.
+pit|noun|a mine or large hole; the trading floor of an exchange|Prices were called across the pit.|The pit closed after forty years.
+intrigue|noun|secret plotting; something that arouses curiosity|Boardroom intrigue delayed the appointment.|The bid caused much intrigue in the City.
+patch|noun|a small area or piece; a fix for software|The vendor released a security patch.|Sales hit a rough patch in the summer.
+brave|adjective|willing to face danger or difficulty|It was a brave decision to cut the dividend.|She made a brave attempt to save the plant.
+pending|adjective|awaiting a decision or settlement|The claim is still pending.|Trading was halted pending an announcement.
+scatter|verb|to throw or spread things in different directions|Branches are scattered across twelve countries.|Papers were scattered over the desk.
+annum|noun|a year, used in the phrase per annum|The loan carries six per cent per annum.|Rent is 40,000 per annum.
+mar|verb|to spoil or damage the quality of something|A strike marred an otherwise strong year.|Poor service marred the launch.
+restrain|verb|to hold back or limit something|Weak demand restrained price increases.|The covenant restrains further borrowing.
+configuration|noun|the particular arrangement of parts or settings|The server configuration was changed on Friday.|Each configuration carries a different price.
+reportedly|adverb|according to what has been reported|The bid is reportedly worth two billion.|He has reportedly resigned.
+rewrite|verb|to write something again in a different form|They rewrote the supply contract.|The loan terms were rewritten in 2021.
+broaden|verb|to make something wider or more inclusive|The firm broadened its product range.|We broadened the search to three countries.
+negotiator|noun|a person who discusses terms to reach an agreement|Their chief negotiator flew in on Monday.|She is a tough but fair negotiator.
+offensive|adjective|causing offence; relating to attack|The remark was deeply offensive to staff.|They launched an offensive marketing push.
+rape|noun|the crime of forced sexual intercourse|He was convicted of rape.|The charity supports victims of rape.
+embody|verb|to express or represent an idea in a concrete form|The brand embodies reliability.|These terms are embodied in the contract.
+deployment|noun|the act of putting resources or staff into use|Deployment of the system starts in June.|The deployment of capital was carefully staged.
+detection|noun|the act of discovering something hidden|Early detection of fraud saved millions.|The sensors improve leak detection.
+bullet|noun|a small metal projectile fired from a gun; a dotted list item|Keep each bullet to one line.|The plan dodged a bullet when rates fell.
+permanently|adverb|for ever, without change|The plant closed permanently in March.|Her role became permanently remote.
+intelligent|adjective|able to learn and understand well|She is an intelligent negotiator.|The lift uses intelligent scheduling.
+conservation|noun|protection of resources or the environment|The grant funds water conservation.|Energy conservation cut the bill by a third.
+slim|adjective|thin; very small in degree|The margin is slim on these goods.|There is only a slim chance of approval.
+synergy|noun|extra value created when two businesses combine|The merger promised 50 million in synergy.|Management overstated the synergy.
+incomplete|adjective|not finished or lacking parts|The application was returned as incomplete.|The records for 2018 are incomplete.
+beam|noun|a long piece of timber or metal; a ray of light|A steel beam supports the roof.|A beam of light crossed the loading bay.
+disguise|verb|to change an appearance so as to hide the truth|The loss was disguised as a provision.|He disguised the transfer as a management fee.
+charitable|adjective|relating to charity; generous in judgement|The trust has charitable status.|She made a charitable donation of shares.
+selective|adjective|choosing carefully from a range of options|The fund is highly selective about deals.|They took a selective approach to hiring.
+assertion|noun|a confident statement made without proof|His assertion was not supported by the data.|The claim rests on a single assertion.
+dictatorship|noun|government by a ruler with absolute power|The country emerged from a long dictatorship.|Trade was tightly controlled under the dictatorship.
+fraudulent|adjective|done with intent to deceive for gain|The invoices were found to be fraudulent.|He faces charges of fraudulent trading.
+constituent|noun|a part of a whole; a voter in a district|Sugar is the main constituent of the syrup.|She met her constituents on Saturday.
+compatible|adjective|able to work or exist together|The software is compatible with older machines.|Their goals are not compatible.
+fiduciary|adjective|relating to a duty to act in another's financial interest|Trustees owe a fiduciary duty to members.|He breached his fiduciary obligations.
+inference|noun|a conclusion drawn from evidence|The inference is that demand is softening.|Her inference went beyond the figures.
+speculate|verb|to buy assets hoping for a profit from price moves; to guess|He speculated in commodity futures.|Analysts speculated about a takeover.
+liter|noun|a metric unit of volume equal to 1,000 cubic centimetres|The bottle holds two liters.|Fuel costs a euro a liter.
+citizenship|noun|the legal status of belonging to a country|She applied for citizenship last year.|Dual citizenship is permitted there.
+rebound|verb|to recover after a fall|Sales rebounded strongly in the autumn.|The share price rebounded within a week.
+beverage|noun|a drink, especially one sold commercially|The beverage division grew by eight per cent.|They supply hot beverages to offices.
+scorecard|noun|a summary of performance against targets|The balanced scorecard tracks four measures.|The supplier scorecard is reviewed quarterly.
+ounce|noun|a unit of weight equal to about 28 grams|Gold closed at 1,900 dollars an ounce.|The sample weighed four ounces.
+tunnel|noun|an underground passage|The tunnel cut the journey by an hour.|Construction of the tunnel ran over budget.
+clinic|noun|a place where patients receive treatment or advice|The company runs a clinic for staff.|She opened a dental clinic downtown.
+referral|noun|the act of sending someone to another person or service|Most new business comes by referral.|The doctor wrote a referral to a specialist.
+plague|verb|to trouble something repeatedly|Delays plagued the project from the start.|Supply problems plagued the plant all year.
+killer|noun|a person or thing that kills; something decisive|High rent was the killer for the shop.|Latency is a killer in this market.
+grave|adjective|very serious or worrying|The report raises grave concerns about safety.|The firm is in grave financial difficulty.
+residence|noun|the place where a person lives; the fact of living somewhere|He claims residence in Ireland for tax.|The deed names her principal residence.
+poster|noun|a large printed sheet used for advertising|Posters advertised the new route.|They printed posters for the trade fair.
+contributor|noun|a person who gives money, work or ideas|Freight was the largest contributor to costs.|She is a regular contributor to the journal.
+cognitive|adjective|relating to thinking, learning and understanding|The training addresses cognitive bias in hiring.|Fatigue reduces cognitive performance.
+negotiable|adjective|open to discussion; transferable to another holder|The salary is negotiable.|A bill of exchange is a negotiable instrument.
+reconstruction|noun|the act of rebuilding or reorganising something|The reconstruction of the plant took a year.|Debt reconstruction saved the company.
+restate|verb|to express again, or to correct published accounts|The company restated its 2022 earnings.|Let me restate the offer clearly.
+rightly|adverb|correctly or justifiably|Shareholders rightly questioned the bonus.|She rightly insisted on written terms.
+converge|verb|to come together towards the same point or level|The two estimates converge at about 5 per cent.|Bond yields converged after the ruling.
+sadly|adverb|unfortunately; in a sorrowful manner|Sadly the branch will close in May.|Sadly, the figures confirm the trend.
+paramilitary|adjective|organised like an army but not part of the official forces|Paramilitary groups controlled the border.|The company withdrew after paramilitary threats.
+incorrect|adjective|not right or accurate|The invoice total was incorrect.|An incorrect address delayed delivery.
+compulsory|adjective|required by law or rules|Insurance is compulsory for all vehicles.|Attendance at the briefing is compulsory.
+dismantle|verb|to take apart, or to break up an organisation|They dismantled the loss-making division.|Engineers dismantled the old line.
+precision|noun|exactness and accuracy|The parts are made to high precision.|He answered with lawyerly precision.
+ink|noun|coloured liquid used for writing or printing|The printer is low on ink.|The contract was signed in black ink.
+duly|adverb|in the correct or expected manner|The form was duly signed and filed.|The resolution was duly passed.
+baseball|noun|a bat-and-ball team sport popular in North America|The firm sponsors a baseball team.|They entertained clients at a baseball game.
+reformist|adjective|favouring gradual reform rather than radical change|A reformist minister took over the ministry.|The reformist wing supported the merger.
+imminent|adjective|about to happen very soon|A rate rise looks imminent.|The launch is imminent.
+editorial|noun|a newspaper article giving the paper's opinion|The editorial criticised the bailout.|He wrote an editorial on trade policy.
+sympathy|noun|understanding and concern for another's trouble|The board expressed sympathy for the staff.|She has little sympathy with that argument.
+forecaster|noun|a person who predicts future figures or conditions|Forecasters expect slower growth.|The forecaster revised her estimate twice.
+clip|noun|a small fastener; a short piece of film|A clip holds the pages together.|The clip was shared widely online.
+conceal|verb|to hide something or keep it secret|The losses were concealed for two years.|He concealed the payment from the auditors.
+lab|noun|a laboratory where research or testing is done|The samples went to an outside lab.|The lab employs thirty researchers.
+unrelated|adjective|not connected with something else|The two cases are entirely unrelated.|He resigned for unrelated reasons.
+clarity|noun|the quality of being clear and easy to understand|The clause lacks clarity.|We need clarity on the pricing.
+rigorous|adjective|strict, careful and thorough|The tests are rigorous and well documented.|She applied a rigorous method.
+suite|noun|a set of rooms, products or programs|They booked a suite at the hotel.|The suite includes mail and calendar tools.
+flotation|noun|the sale of a company's shares to the public for the first time|The flotation raised 300 million.|They postponed the flotation until autumn.
+#deck BSL
+atom|noun|the smallest unit of a chemical element|Carbon atoms form long chains.|The model shows how atoms bond.
+hitherto|adverb|until now; up to this time|Hitherto the market had been closed to imports.|The data reveal a hitherto unknown pattern.
+apple|noun|a round firm fruit with red, green or yellow skin|The region exports apples to Asia.|She packed an apple for lunch.
+maneuver|noun|a careful or clever move to gain advantage|The bid was a defensive maneuver.|A tax maneuver cut the group's liability.
+prosperous|adjective|successful and financially comfortable|The town grew prosperous on shipping.|He runs a prosperous family firm.
+launder|verb|to wash clothes; to pass criminal money through legitimate business|They were accused of laundering drug money.|The accounts were used to launder cash.
+statistically|adverb|according to statistical analysis|The difference is not statistically significant.|Statistically the risk is very small.
+instructor|noun|a person who teaches a practical skill|The instructor runs safety courses for staff.|She works as a driving instructor.
+instruct|verb|to teach someone, or to give an official order|The client instructed us to sell.|He instructed the broker to hold the position.
+specialization|noun|concentration on one particular area of work|Her specialization is transfer pricing.|Increased specialization raised productivity.
+globally|adverb|throughout the whole world|The group employs 40,000 people globally.|Prices are set globally, not locally.
+hungry|adjective|wanting food; eager for something|The firm is hungry for acquisitions.|The children came home hungry.
+cleric|noun|a priest or other religious official|A senior cleric opened the ceremony.|Clerics opposed the gambling licence.
+pronounce|verb|to say a word in a particular way; to declare officially|The judge pronounced the contract void.|She could not pronounce the supplier's name.
+archive|noun|a store of historical records|The archive holds every annual report.|Old contracts are kept in the archive.
+unify|verb|to bring separate parts together as one|They unified the two sales teams.|A single platform unified the brands.
+redesign|verb|to design something again in a new form|They redesigned the packaging to cut waste.|The site was redesigned for mobile users.
+adhere|verb|to stick to a surface, or to follow a rule closely|All suppliers must adhere to the code.|The label adheres to wet surfaces.
+dash|verb|to run somewhere quickly|He dashed to catch the last flight.|She dashed off a note before leaving.
+enthusiastic|adjective|showing strong interest and approval|The response from clients was enthusiastic.|He is enthusiastic about the merger.
+rein|noun|a strap for controlling a horse; a means of control|The chief executive took the reins in May.|The board kept a tight rein on spending.
+dismissal|noun|the act of removing someone from a job|He is claiming unfair dismissal.|Her dismissal was announced on Friday.
+empowerment|noun|giving people the authority to act for themselves|The scheme aims at staff empowerment.|Empowerment of local managers sped up decisions.
+revival|noun|a return to strength or popularity|The high street is enjoying a revival.|A revival in demand lifted profits.
+nationalize|verb|to transfer private industry to state ownership|The government nationalized the railways.|Two banks were nationalized during the crisis.
+swiftly|adverb|quickly and without delay|The board acted swiftly to replace him.|Costs rose swiftly after the ruling.
+trainee|noun|a person being trained for a job|The firm hires twenty trainees a year.|She joined as a trainee accountant.
+nationalism|noun|strong identification with and support for one's nation|Rising nationalism disrupted trade talks.|Economic nationalism favours local suppliers.
+void|adjective|having no legal force|The contract is void without a signature.|The court declared the clause void.
+confirmation|noun|a statement or document proving something is true|Please send written confirmation of the order.|We await confirmation from the bank.
+prejudice|noun|an unfair opinion formed in advance; harm to a legal right|The policy was settled without prejudice.|Hiring prejudice is unlawful.
+enforceable|adjective|able to be imposed by law|The clause is not enforceable in that state.|A verbal promise is rarely enforceable.
+instinct|noun|a natural tendency to behave in a certain way|Her instinct was to walk away from the deal.|Good traders trust their instincts.
+dub|verb|to give something a name or nickname|The press dubbed it the deal of the decade.|The model was dubbed the workhorse.
+deliberate|adjective|done on purpose, or slow and careful|The omission was deliberate.|She took a deliberate approach to the review.
+approximation|noun|a figure close to but not exactly the true value|The total is a rough approximation.|Use 3.14 as an approximation.
+unsecured|adjective|not backed by collateral|Unsecured creditors recovered ten pence in the pound.|The loan was wholly unsecured.
+quotation|noun|a stated price for work or goods; a quoted passage|We asked three builders for a quotation.|The quotation is valid for thirty days.
+cruise|noun|a holiday voyage on a ship|They booked a Baltic cruise.|The cruise line ordered two new ships.
+timetable|noun|a schedule showing when things happen|The timetable for the merger slipped.|Trains run to a reduced timetable.
+mold|noun|a hollow form used to shape material; a fungus growing on damp surfaces|The parts are cast in a steel mold.|Mold had spoiled the stored goods.
+blast|noun|a violent explosion or rush of air|The blast damaged the warehouse roof.|A blast of cold air hit the loading bay.
+seeker|noun|a person looking for something|The site matches job seekers with employers.|Yield seekers moved into corporate bonds.
+accomplishment|noun|something achieved successfully|Clearing the debt was a real accomplishment.|The award honours lifetime accomplishment.
+alas|interjection|unfortunately; expressing regret|Alas, the funding was withdrawn.|Alas, the figures tell another story.
+impair|verb|to weaken or reduce the value of something|The write-down impaired the asset.|Fatigue impairs judgement.
+memorandum|noun|a written note recording terms or information|They signed a memorandum of understanding.|The memorandum sets out each party's duties.
+testify|verb|to give evidence formally|She testified before the committee.|Two auditors testified at the hearing.
+prod|verb|to push gently, or to urge someone into action|Regulators prodded the bank into raising capital.|He prodded the team for an answer.
+liberalize|verb|to remove restrictions on trade or an industry|The country liberalized its energy market.|Liberalized rules attracted foreign banks.
+bully|verb|to intimidate someone weaker|Large buyers bully small suppliers on terms.|He was bullied into signing.
+persistent|adjective|continuing over a long period despite difficulty|Persistent losses forced the closure.|She was persistent in chasing payment.
+catastrophe|noun|a sudden event causing great damage|The recall was a catastrophe for the brand.|Insurers model catastrophe risk carefully.
+endless|adjective|seeming to have no end|The approvals involved endless paperwork.|They held endless meetings about the budget.
+revaluation|noun|an upward restatement of the value of an asset or currency|The revaluation added 20 million to the balance sheet.|A currency revaluation hurt exporters.
+swell|verb|to grow larger in size or number|Order books swelled over the summer.|The workforce swelled to 5,000.
+cancellation|noun|the act of calling off something arranged|Late cancellation carries a fee.|The cancellation of the order cost us dearly.
+worthy|adjective|deserving respect or attention|The project is worthy of support.|She is a worthy successor.
+resale|noun|the selling of something already bought|The licence forbids resale of the data.|Resale values held up well.
+progressive|adjective|happening gradually; favouring reform; rising with the amount taxed|The country has a progressive income tax.|They took a progressive approach to parental leave.
+corrective|adjective|intended to put something right|The auditor demanded corrective action.|Corrective maintenance cut downtime.
+physician|noun|a doctor of medicine|The plan covers physician visits.|A company physician examined the staff.
+genocide|noun|the deliberate killing of a large group of people|The tribunal tried him for genocide.|The museum documents the genocide.
+legitimacy|noun|the quality of being lawful or properly authorised|Shareholders questioned the legitimacy of the vote.|The regime lacked legitimacy abroad.
+speculator|noun|a person who trades assets hoping to profit from price moves|Speculators drove the price higher.|Currency speculators tested the peg.
+inconsistent|adjective|not in keeping with other facts or behaviour|His account is inconsistent with the records.|Service quality was inconsistent.
+captain|noun|the person in command of a ship, aircraft or team|The captain signed for the cargo.|She was made captain of the project team.
+plainly|adverb|clearly and simply|The terms are plainly set out in clause four.|He plainly disagreed with the plan.
+equate|verb|to treat two things as equal or equivalent|Do not equate turnover with profit.|Critics equate the fee with a tax.
+programmer|noun|a person who writes computer software|The team hired two more programmers.|A programmer traced the fault in an hour.
+unexpectedly|adverb|in a way that was not foreseen|Sales fell unexpectedly in June.|The chairman resigned unexpectedly.
+timber|noun|wood prepared for building|Timber prices doubled in a year.|The frame is made of local timber.
+credential|noun|a qualification or document proving identity or ability|She has strong academic credentials.|Guards checked every credential at the gate.
+lately|adverb|recently; in the recent past|Orders have been slow lately.|He has been travelling a lot lately.
+randomly|adverb|without any pattern or plan|Files were selected randomly for audit.|Accounts are randomly checked each month.
+colonial|adjective|relating to rule over a distant territory|The railway dates from the colonial period.|Colonial trade shaped the port.
+underpin|verb|to support or form the basis of something|Strong cash flow underpins the dividend.|Long contracts underpin the valuation.
+diary|noun|a book for recording appointments or daily events|Put the meeting in my diary.|She kept a diary of every call.
+heir|noun|a person who inherits property or a title|His heirs contested the will.|She is heir to a shipping fortune.
+genuinely|adverb|truly and sincerely|He was genuinely sorry about the delay.|The offer is genuinely open to all staff.
+passport|noun|an official document allowing travel abroad|Bring your passport to the interview.|Her passport expires next year.
+severely|adverb|very seriously or harshly|The drought severely cut the harvest.|Output was severely restricted.
+grim|adjective|unpleasant and worrying|The outlook for the sector is grim.|Trading was grim over the winter.
+relational|adjective|concerning relationships between things, as in a relational database|The data sits in a relational database.|They stress relational selling over one-off deals.
+brutal|adjective|very harsh or cruel|Competition in the sector is brutal.|The report made brutal reading.
+quasi|prefix|partly or seemingly, as in quasi-official|The body has quasi-judicial powers.|It is a quasi-public institution.
+monopolist|noun|a firm or person controlling the whole supply of a product|The regulator treated the utility as a monopolist.|A monopolist can set prices at will.
+physically|adverb|in a bodily or material way|The goods were physically inspected.|The servers are physically separate.
+disposition|noun|a person's usual mood; the act of disposing of an asset|The disposition of the land raised 4 million.|She has a calm disposition under pressure.
+histogram|noun|a bar chart showing how often values occur|The histogram shows the spread of claim sizes.|Plot the returns as a histogram.
+misunderstand|verb|to fail to interpret something correctly|I misunderstood the delivery terms.|Do not misunderstand the warranty.
+stack|noun|a neat pile of things|A stack of invoices sat unpaid.|He kept a stack of reports on the floor.
+recipe|noun|a set of instructions for cooking; a formula for a result|Cheap credit is a recipe for trouble.|The chef guards the recipe closely.
+outgoing|adjective|leaving a position; friendly and sociable|The outgoing chairman gave a short speech.|She is outgoing and good with clients.
+worksheet|noun|a sheet for working out figures, or a tab in a spreadsheet|Each worksheet covers one division.|Enter the totals on the summary worksheet.
+biography|noun|an account of a person's life|He wrote a biography of the founder.|Her biography sold 200,000 copies.
+serial|adjective|forming a series; repeated|Each unit has a serial number.|He is a serial entrepreneur.
+intercept|verb|to stop or catch something on its way|Customs intercepted the shipment.|The email was intercepted in transit.
+dent|verb|to make a hollow mark; to reduce something slightly|The recall dented confidence in the brand.|Higher fuel costs dented margins.
+absorption|noun|the taking in of something; the allocation of overheads to products|Full absorption costing spreads fixed overheads.|Absorption of the smaller firm took a year.
+importer|noun|a person or firm that brings goods into a country|The country is a net importer of grain.|Importers face new paperwork at the border.
+verbal|adjective|spoken rather than written|A verbal agreement is hard to prove.|He gave verbal notice to his landlord.
+peacekeeping|adjective|relating to military forces maintaining peace|Peacekeeping troops secured the port.|The budget funds a peacekeeping mission.
+continuity|noun|the state of continuing without interruption|The plan ensures business continuity.|Continuity of supply is the main concern.
+geography|noun|the study of the earth's features; the layout of an area|The geography of the region raises freight costs.|She teaches economic geography.
+dismal|adjective|very poor or depressing|The quarter produced dismal results.|Attendance was dismal.
+magnetic|adjective|having the properties of a magnet; strongly attractive|The data is stored on magnetic tape.|He has a magnetic presence in meetings.
+generalize|verb|to form a broad conclusion from limited cases|It is risky to generalize from one market.|Do not generalize from a single quarter.
+confrontation|noun|an open conflict or hostile meeting|The meeting ended in confrontation.|He avoided confrontation with the union.
+demise|noun|the end or failure of something; a person's death|The demise of the chain surprised nobody.|Cheap imports hastened its demise.
+reversal|noun|a change to the opposite direction or decision|The court ordered a reversal of the fine.|A reversal of policy followed the election.
+tide|noun|the rise and fall of the sea; a general trend|The tide of opinion turned against the levy.|A rising tide of orders filled the plant.
+saver|noun|a person who puts money aside|Low rates punished savers.|The bank courts small savers.
+tick|verb|to mark with a check; to make a light repeated sound|Tick the box to accept the terms.|The clock ticked through the long meeting.
+bug|noun|an insect; a fault in software|The release fixed a serious bug.|A bug in the billing code overcharged clients.
+intensify|verb|to become or make stronger|Competition intensified after the merger.|Pressure on margins intensified.
+reluctance|noun|unwillingness to do something|There is reluctance to raise prices.|She signed with obvious reluctance.
+aviation|noun|the industry of flying aircraft|Aviation fuel costs rose sharply.|He works in civil aviation.
+defy|verb|to refuse to obey, or to resist explanation|The results defy the forecasts.|They defied the court order.
+confer|verb|to grant something formally, or to discuss together|The licence confers exclusive rights.|The partners conferred before replying.
+portable|adjective|easily carried or moved|The pension is portable between employers.|The unit is portable and battery powered.
+surveillance|noun|close observation of someone or something|The site is under constant surveillance.|Market surveillance detected the trades.
+decimal|adjective|based on units of ten|Prices are quoted to two decimal places.|The system uses decimal currency.
+realizable|adjective|able to be converted into cash|Stock is held at net realizable value.|The realizable value fell below cost.
 `
 
 export const NOTES = parseNotes(RAW)

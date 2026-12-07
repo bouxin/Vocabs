@@ -51,7 +51,7 @@ that answers "how much of this list do I have?".
 - **Spaced repetition** — SM-2 with Anki-style learning steps (1 min / 10 min, then
   daily intervals scaled by an ease factor). Grade each card Again / Hard / Good / Easy;
   the button shows the interval it will give you.
-- **Every card is written.** All 3,225 cards carry a meaning, a pattern or function
+- **Every card is written.** All 7,773 cards carry a meaning, a pattern or function
   label, and two example sentences, with the phrase highlighted even when inflected
   ("give rise to" → "gave rise to"). Cards still show a **gap-fill** prompt where one
   suits — `______ ability` → *cognitive* — and the reveal gives the full phrase, its
@@ -213,10 +213,12 @@ scripts/     import-lists.py   regenerates the two list files
   from the [EAP Foundation](https://www.eapfoundation.com/vocab/academic/acl/) pages,
   which publish them in full. The meanings and example sentences in `notes.ts` are
   written for this app.
-- **Coverage.** 7,509 of 7,773 cards carry a meaning. The 264 without one are
-  exactly the BSL words still to be written by hand: 1,480 of 1,744 are done.
-  Example sentences: 2,366 of 2,809 NGSL words and 1,480 of 1,744 BSL words so
-  far; ACL and AFL are complete. The AFL's overlapping n-grams
+- **Coverage.** All 7,773 cards carry a meaning and two example sentences —
+  ACL, AFL, all 2,809 NGSL words and all 1,744 BSL words. The NGSL cards use the
+  list's own published definitions; the BSL definitions are written for this app
+  in their business sense, because no official BSL glossary exists and general
+  dictionaries give the wrong sense for words like *equity*, *par*, *tranche* and
+  *outstanding*. The AFL's overlapping n-grams
   ("part of the", "of the fact", "is for the") are glossed as **fragments** — the
   note describes what the chunk frames rather than pretending it has a meaning of
   its own. The spoken sublist is glossed in its own register, as lecture frames,
