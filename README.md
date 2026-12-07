@@ -17,6 +17,12 @@ TypeScript + React + Vite. No backend, no account, no network calls at runtime.
 | NGSL | 2,809 | The core words covering most general English, with the list's own definitions |
 | BSL | 1,744 | Business words that, with the NGSL, cover most business English |
 
+Example sentences are being written list by list, most frequent first. The NGSL
+definition comes from the published list, so an NGSL note leaves the meaning
+field empty and supplies only the part of speech and the examples; the BSL
+publishes no definitions, so each BSL note writes the business sense in full —
+`equity` is ownership, not fairness, and `outstanding` means unpaid.
+
 NGSL and BSL do not overlap at all: they are designed to be learned together.
 
 ## Sifting — finding the gaps
@@ -207,7 +213,9 @@ scripts/     import-lists.py   regenerates the two list files
   from the [EAP Foundation](https://www.eapfoundation.com/vocab/academic/acl/) pages,
   which publish them in full. The meanings and example sentences in `notes.ts` are
   written for this app.
-- **Coverage is complete**: 3,225 of 3,225 cards. The AFL's overlapping n-grams
+- **Coverage.** 6,128 of 7,773 cards carry a meaning. The gap is the BSL, whose
+  definitions are written by hand: 100 of 1,744 done. Example sentences: 206 of
+  2,809 NGSL words and 100 of 1,744 BSL words so far; ACL and AFL are complete. The AFL's overlapping n-grams
   ("part of the", "of the fact", "is for the") are glossed as **fragments** — the
   note describes what the chunk frames rather than pretending it has a meaning of
   its own. The spoken sublist is glossed in its own register, as lecture frames,
