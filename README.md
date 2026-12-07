@@ -213,9 +213,9 @@ scripts/     import-lists.py   regenerates the two list files
   from the [EAP Foundation](https://www.eapfoundation.com/vocab/academic/acl/) pages,
   which publish them in full. The meanings and example sentences in `notes.ts` are
   written for this app.
-- **Coverage.** 6,228 of 7,773 cards carry a meaning. The gap is the BSL, whose
-  definitions are written by hand: 200 of 1,744 done. Example sentences: 406 of
-  2,809 NGSL words and 200 of 1,744 BSL words so far; ACL and AFL are complete. The AFL's overlapping n-grams
+- **Coverage.** 6,428 of 7,773 cards carry a meaning. The gap is the BSL, whose
+  definitions are written by hand: 400 of 1,744 done. Example sentences: 706 of
+  2,809 NGSL words and 400 of 1,744 BSL words so far; ACL and AFL are complete. The AFL's overlapping n-grams
   ("part of the", "of the fact", "is for the") are glossed as **fragments** — the
   note describes what the chunk frames rather than pretending it has a meaning of
   its own. The spoken sublist is glossed in its own register, as lecture frames,
