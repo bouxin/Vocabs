@@ -213,9 +213,9 @@ scripts/     import-lists.py   regenerates the two list files
   from the [EAP Foundation](https://www.eapfoundation.com/vocab/academic/acl/) pages,
   which publish them in full. The meanings and example sentences in `notes.ts` are
   written for this app.
-- **Coverage.** 7,029 of 7,773 cards carry a meaning. The 744 without one are
-  exactly the BSL words still to be written by hand: 1,000 of 1,744 are done.
-  Example sentences: 1,606 of 2,809 NGSL words and 1,000 of 1,744 BSL words so
+- **Coverage.** 7,229 of 7,773 cards carry a meaning. The 544 without one are
+  exactly the BSL words still to be written by hand: 1,200 of 1,744 are done.
+  Example sentences: 1,906 of 2,809 NGSL words and 1,200 of 1,744 BSL words so
   far; ACL and AFL are complete. The AFL's overlapping n-grams
   ("part of the", "of the fact", "is for the") are glossed as **fragments** — the
   note describes what the chunk frames rather than pretending it has a meaning of
