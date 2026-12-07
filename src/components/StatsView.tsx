@@ -17,6 +17,10 @@ export function StatsView({ store }: { store: Store }) {
           <span>Remembered</span>
         </div>
         <div className="stat">
+          <b>{totals.known.toLocaleString()}</b>
+          <span>Already known</span>
+        </div>
+        <div className="stat">
           <b>{totals.mature}</b>
           <span>Mature (21d+)</span>
         </div>
@@ -68,16 +72,18 @@ export function StatsView({ store }: { store: Store }) {
         <div className="card" key={d.deck} style={{ marginBottom: 10 }}>
           <div className="row">
             <span className={`pill ${d.deck.toLowerCase()}`}>{d.deck}</span>
-            <span className="faint">
-              {d.remembered} / {d.total} remembered
+            <span className="faint tnum">
+              {d.coverage}% covered · {d.total.toLocaleString()} cards
             </span>
           </div>
           <div className="progress-track" style={{ marginTop: 10 }}>
             <div className="progress-fill" style={{ width: `${(d.remembered / d.total) * 100}%` }} />
+            <div className="progress-fill known" style={{ width: `${(d.known / d.total) * 100}%` }} />
           </div>
           <div className="row" style={{ marginTop: 10 }}>
-            <span className="faint">Seen {d.seen}</span>
-            <span className="faint">Mature {d.mature}</span>
+            <span className="faint tnum">Learned {d.remembered}</span>
+            <span className="faint tnum">Known {d.known}</span>
+            <span className="faint tnum">Unsifted {d.unsifted}</span>
           </div>
         </div>
       ))}

@@ -134,6 +134,12 @@ BRITISH = {
 # Words the dictionary does not carry (abbreviations, symbols).
 EXTRA = {
     'sb': 'ˌɛsˈbi', 'sth': 'ˌɛsˌtiˈeɪʧ',
+    # Business and technical words the dictionary predates.
+    'externality': 'ˌɛkstɚˈnæləti',
+    'ordinate': 'ˈɔrdənət',
+    'subprime': 'ˈsʌbˌpraɪm',
+    'tuple': 'ˈtupəl',
+    'unauthorize': 'ʌnˈɔθɚˌaɪz',
     'er': 'ɚ', 'uh': 'ʌ', 'mm': 'm',
     '...': '…',
 }
@@ -691,6 +697,8 @@ def match_key(term):
 def collect_terms():
     acl = [parts[0] for _, parts in data_rows(raw_block(os.path.join(ROOT, 'src', 'data', 'acl-list.ts')), 2)]
     afl = [parts[0] for _, parts in data_rows(raw_block(os.path.join(ROOT, 'src', 'data', 'afl-list.ts')), 5)]
+    ngsl = [parts[0] for _, parts in data_rows(raw_block(os.path.join(ROOT, 'src', 'data', 'ngsl-list.ts')), 4)]
+    bsl = [parts[0] for _, parts in data_rows(raw_block(os.path.join(ROOT, 'src', 'data', 'bsl-list.ts')), 4)]
     notes = [(deck, parts[0]) for deck, parts in data_rows(raw_block(os.path.join(ROOT, 'src', 'data', 'notes.ts')), 4)]
 
     # Mirror src/data/index.ts: notes attach to list entries, and any note left
@@ -702,7 +710,7 @@ def collect_terms():
         by_loose.setdefault(match_key(term), i)
 
     used = set()
-    for term in acl + afl:
+    for term in acl + afl + ngsl + bsl:
         i = by_exact.get(exact_key(term))
         if i is None:
             i = by_loose.get(match_key(term))
@@ -713,7 +721,7 @@ def collect_terms():
 
     terms = []
     seen = set()
-    for term in acl + afl + extras:
+    for term in acl + afl + ngsl + bsl + extras:
         if term not in seen:
             seen.add(term)
             terms.append(term)
@@ -729,7 +737,8 @@ def main():
     print(f'CMU dictionary: {len(cmu)} headwords')
 
     terms, n_acl, n_afl, n_extra = collect_terms()
-    print(f'cards: {n_acl} ACL + {n_afl} AFL + {n_extra} extra = {len(terms)}')
+    print(f'cards: {n_acl} ACL + {n_afl} AFL + {len(terms) - n_acl - n_afl - n_extra} word-list '
+          f'+ {n_extra} extra = {len(terms)}')
 
     not_found = set()
     rows = []

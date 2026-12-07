@@ -10,6 +10,21 @@ export function spoken(term: string) {
 }
 
 /**
+ * The lists write "sb" for "somebody". It is a placeholder in the written
+ * form but a real word when the phrase is spoken, so speech expands it while
+ * the displayed phrase keeps the list's own spelling.
+ */
+const PLACEHOLDERS: Record<string, string> = { sb: 'somebody', sth: 'something' }
+
+/** What a text-to-speech voice should actually say. */
+export function speakable(term: string) {
+  return spoken(term)
+    .split(' ')
+    .map((w) => PLACEHOLDERS[w.toLowerCase()] ?? w)
+    .join(' ')
+}
+
+/**
  * Exact key: the phrase as written, only brackets and spacing normalised.
  * Tried first, so two list entries that differ only by an article —
  * "point of view" and "the point of view" — keep their own notes.

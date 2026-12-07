@@ -5,12 +5,25 @@ import type { Store } from '../lib/store'
 import { isMature, isRemembered } from '../lib/srs'
 import { CardSheet } from './CardSheet'
 
-type Filter = 'all' | DeckId | 'core' | 'written' | 'spoken' | 'new' | 'learning' | 'remembered' | 'examples'
+type Filter =
+  | 'all'
+  | DeckId
+  | 'core'
+  | 'written'
+  | 'spoken'
+  | 'new'
+  | 'learning'
+  | 'remembered'
+  | 'examples'
+  | 'known'
+  | 'unsifted'
 
 const FILTERS: { id: Filter; label: string }[] = [
   { id: 'all', label: 'All' },
   { id: 'ACL', label: 'ACL' },
   { id: 'AFL', label: 'AFL' },
+  { id: 'NGSL', label: 'NGSL' },
+  { id: 'BSL', label: 'BSL' },
   { id: 'core', label: 'AFL core' },
   { id: 'written', label: 'AFL written' },
   { id: 'spoken', label: 'AFL spoken' },
@@ -18,15 +31,24 @@ const FILTERS: { id: Filter; label: string }[] = [
   { id: 'new', label: 'Not started' },
   { id: 'learning', label: 'Learning' },
   { id: 'remembered', label: 'Remembered' },
+  { id: 'known', label: 'Already known' },
+  { id: 'unsifted', label: 'Unsifted' },
 ]
 
-function matches(card: Card, filter: Filter, progress: Store['state']['progress']) {
+function matches(
+  card: Card,
+  filter: Filter,
+  progress: Store['state']['progress'],
+  sifted: Store['state']['sifted'],
+) {
   const p = progress[card.id]
   switch (filter) {
     case 'all':
       return true
     case 'ACL':
     case 'AFL':
+    case 'NGSL':
+    case 'BSL':
       return card.deck === filter
     case 'core':
     case 'written':
@@ -40,6 +62,10 @@ function matches(card: Card, filter: Filter, progress: Store['state']['progress'
       return !!p && p.stage === 'learning'
     case 'remembered':
       return isRemembered(p)
+    case 'known':
+      return sifted[card.id] === 'known'
+    case 'unsifted':
+      return !sifted[card.id] && (!p || p.stage === 'new')
   }
 }
 
@@ -52,7 +78,7 @@ export function BrowseView({ store }: { store: Store }) {
   const results = useMemo(() => {
     const needle = q.trim().toLowerCase()
     return ALL_CARDS.filter((c) => {
-      if (!matches(c, filter, state.progress)) return false
+      if (!matches(c, filter, state.progress, state.sifted)) return false
       if (!needle) return true
       return (
         c.term.toLowerCase().includes(needle) ||
@@ -62,7 +88,7 @@ export function BrowseView({ store }: { store: Store }) {
         c.examples.some((e) => e.toLowerCase().includes(needle))
       )
     })
-  }, [q, filter, state.progress])
+  }, [q, filter, state.progress, state.sifted])
 
   const shown = results.slice(0, 300)
 
@@ -107,8 +133,15 @@ export function BrowseView({ store }: { store: Store }) {
         <div className="list-wrap">
           {shown.map((c) => {
             const p = state.progress[c.id]
-            const cls =
-              !p || p.stage === 'new' ? '' : isMature(p) ? 'mature' : isRemembered(p) ? 'review' : 'learning'
+            const cls = state.sifted[c.id] === 'known'
+              ? 'known'
+              : !p || p.stage === 'new'
+                ? ''
+                : isMature(p)
+                  ? 'mature'
+                  : isRemembered(p)
+                    ? 'review'
+                    : 'learning'
             return (
               <button className="list-item" key={c.id} onClick={() => setOpen(c)}>
                 <span className={`state-dot ${cls}`} aria-hidden />
@@ -118,7 +151,9 @@ export function BrowseView({ store }: { store: Store }) {
                     {c.meaning ??
                       (c.deck === 'ACL'
                         ? c.headwords?.join(', ')
-                        : `${c.sub} · ${c.freqWriting}/M in writing`)}
+                        : c.isWord
+                          ? `#${c.rank} · ${c.freqPerMillion}/M`
+                          : `${c.sub} · ${c.freqWriting}/M in writing`)}
                   </span>
                 </span>
                 <span className={`pill ${c.deck.toLowerCase()}`}>{c.deck}</span>

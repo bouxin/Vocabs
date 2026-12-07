@@ -2,16 +2,18 @@ import { useCallback, useEffect, useRef, useState } from 'react'
 import { useStore } from './lib/store'
 import { HomeView } from './components/HomeView'
 import { StudyView } from './components/StudyView'
+import { SiftView } from './components/SiftView'
 import { BrowseView } from './components/BrowseView'
 import { StatsView } from './components/StatsView'
 import { SettingsView } from './components/SettingsView'
-import { buildQueue } from './lib/session'
+import { buildQueue, siftQueue } from './lib/session'
 
-type View = 'home' | 'study' | 'browse' | 'stats' | 'settings'
+type View = 'home' | 'study' | 'sift' | 'browse' | 'stats' | 'settings'
 
 const TABS: { id: View; icon: string; label: string }[] = [
   { id: 'home', icon: '◉', label: 'Home' },
   { id: 'study', icon: '▶', label: 'Study' },
+  { id: 'sift', icon: '⚖', label: 'Sift' },
   { id: 'browse', icon: '☰', label: 'Words' },
   { id: 'stats', icon: '◴', label: 'Stats' },
 ]
@@ -61,6 +63,7 @@ export default function App() {
 
   const queue = buildQueue(store.state)
   const badge = queue.cards.length
+  const toSift = siftQueue(store.state).length
 
   return (
     <div className="app">
@@ -68,7 +71,7 @@ export default function App() {
         <div className="brand">
           <span className="dot" />
           Vocabs
-          <small>ACL · AFL</small>
+          <small>ACL · AFL · NGSL · BSL</small>
         </div>
         <button
           className="icon-btn"
@@ -80,8 +83,15 @@ export default function App() {
       </header>
 
       <main className="main">
-        {view === 'home' ? <HomeView store={store} onStudy={() => setView('study')} /> : null}
+        {view === 'home' ? (
+          <HomeView
+            store={store}
+            onStudy={() => setView('study')}
+            onSift={() => setView('sift')}
+          />
+        ) : null}
         {view === 'study' ? <StudyView store={store} onDone={() => setView('home')} /> : null}
+        {view === 'sift' ? <SiftView store={store} onDone={() => setView('home')} /> : null}
         {view === 'browse' ? <BrowseView store={store} /> : null}
         {view === 'stats' ? <StatsView store={store} /> : null}
         {view === 'settings' ? (
@@ -105,6 +115,9 @@ export default function App() {
               {t.label}
               {t.id === 'study' && badge > 0 && view !== 'study' ? (
                 <span className="badge">{badge > 99 ? '99+' : badge}</span>
+              ) : null}
+              {t.id === 'sift' && toSift > 0 && view !== 'sift' ? (
+                <span className="badge badge-quiet">{toSift > 999 ? '999+' : toSift}</span>
               ) : null}
             </button>
           ))}

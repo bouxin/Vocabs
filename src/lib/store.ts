@@ -1,7 +1,8 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
-import type { AflSub, AppState, DeckId, Grade, Settings } from './types'
+import type { AflSub, AppState, DeckId, Grade, Settings, SiftVerdict } from './types'
 import { loadState, saveState, todayKey, defaultState } from './storage'
 import { newProgress, schedule } from './srs'
+import { ALL_CARDS } from '../data'
 
 export interface Store {
   state: AppState
@@ -10,6 +11,10 @@ export interface Store {
   setSettings: (patch: Partial<Settings>) => void
   toggleDeck: (deck: DeckId) => void
   toggleSub: (sub: AflSub) => void
+  /** Record what sifting decided; null clears the judgement. */
+  setSifted: (cardId: string, verdict: SiftVerdict | null) => void
+  /** Sifting shortcut: everything in a deck up to this rank is already known. */
+  markKnownUpTo: (deck: DeckId, rank: number) => void
   resetProgress: () => void
   replaceState: (next: AppState) => void
 }
@@ -85,6 +90,28 @@ export function useStore(): Store {
     })
   }, [])
 
+  const setSifted = useCallback((cardId: string, verdict: SiftVerdict | null) => {
+    setState((prev) => {
+      const next = { ...prev.sifted }
+      if (verdict) next[cardId] = verdict
+      else delete next[cardId]
+      return { ...prev, sifted: next }
+    })
+  }, [])
+
+  const markKnownUpTo = useCallback((deck: DeckId, rank: number) => {
+    setState((prev) => {
+      const next = { ...prev.sifted }
+      for (const card of ALL_CARDS) {
+        // Only untouched cards: a card already being studied keeps its history.
+        if (card.deck !== deck || (card.rank ?? Infinity) > rank) continue
+        if (next[card.id] || prev.progress[card.id]) continue
+        next[card.id] = 'known'
+      }
+      return { ...prev, sifted: next }
+    })
+  }, [])
+
   const resetProgress = useCallback(() => {
     setState((prev) => ({ ...defaultState(), settings: prev.settings }))
   }, [])
@@ -92,8 +119,28 @@ export function useStore(): Store {
   const replaceState = useCallback((next: AppState) => setState(rollDay(next)), [])
 
   return useMemo(
-    () => ({ state, review, setSettings, toggleDeck, toggleSub, resetProgress, replaceState }),
-    [state, review, setSettings, toggleDeck, toggleSub, resetProgress, replaceState],
+    () => ({
+      state,
+      review,
+      setSettings,
+      toggleDeck,
+      toggleSub,
+      setSifted,
+      markKnownUpTo,
+      resetProgress,
+      replaceState,
+    }),
+    [
+      state,
+      review,
+      setSettings,
+      toggleDeck,
+      toggleSub,
+      setSifted,
+      markKnownUpTo,
+      resetProgress,
+      replaceState,
+    ],
   )
 }
 

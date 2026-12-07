@@ -11,7 +11,7 @@ export function todayKey(d = new Date()) {
 }
 
 export const DEFAULT_SETTINGS: Settings = {
-  decks: { ACL: true, AFL: true },
+  decks: { ACL: true, AFL: true, NGSL: true, BSL: true },
   subs: { core: true, written: true, spoken: true },
   newPerDay: 15,
   maxReviews: 120,
@@ -25,6 +25,7 @@ export function defaultState(): AppState {
   return {
     version: VERSION,
     progress: {},
+    sifted: {},
     log: [],
     settings: {
       ...DEFAULT_SETTINGS,
@@ -58,6 +59,8 @@ export function loadState(): AppState {
     return {
       version: VERSION,
       progress: parsed.progress ?? {},
+      // Saved before sifting existed: nothing has been judged yet.
+      sifted: parsed.sifted ?? {},
       log: Array.isArray(parsed.log) ? parsed.log : [],
       settings: { ...base.settings, ...(parsed.settings ?? {}), decks, subs },
       lastIntroDate: parsed.lastIntroDate ?? base.lastIntroDate,

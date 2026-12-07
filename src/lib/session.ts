@@ -9,9 +9,31 @@ export interface Queue {
   newCount: number
 }
 
+/** Every card in the decks that are switched on, sifted or not. */
 export function activeCards(state: AppState): Card[] {
   const { decks, subs } = state.settings
   return ALL_CARDS.filter((c) => decks[c.deck] && (!c.sub || subs[c.sub]))
+}
+
+/**
+ * What the study queue may draw on: the active cards minus the ones marked
+ * "already known" while sifting. Coverage counts those; studying skips them.
+ */
+export function studiableCards(state: AppState): Card[] {
+  return activeCards(state).filter((c) => state.sifted[c.id] !== 'known')
+}
+
+/**
+ * Cards still waiting to be judged: not yet sifted and not yet studied.
+ * A card with no meaning cannot be studied, but it can still be judged known
+ * or not from the word alone. Most frequent first, so gaps surface early.
+ */
+export function siftQueue(state: AppState, deck?: Card['deck']): Card[] {
+  return activeCards(state)
+    .filter((c) => !state.sifted[c.id])
+    .filter((c) => !state.progress[c.id] || state.progress[c.id].stage === 'new')
+    .filter((c) => (deck ? c.deck === deck : true))
+    .sort((a, b) => (a.rank ?? Number.MAX_SAFE_INTEGER) - (b.rank ?? Number.MAX_SAFE_INTEGER))
 }
 
 /**
@@ -19,7 +41,7 @@ export function activeCards(state: AppState): Card[] {
  * brand-new cards, interleaved so a session never opens with twenty unknowns.
  */
 export function buildQueue(state: AppState, now = Date.now()): Queue {
-  const pool = activeCards(state)
+  const pool = studiableCards(state)
   const due: Card[] = []
   const fresh: Card[] = []
 
@@ -56,7 +78,7 @@ function interleave(reviews: Card[], fresh: Card[]): Card[] {
 /** How many cards will unlock in the next 24 hours, for the home screen. */
 export function dueTomorrow(state: AppState, now = Date.now()) {
   const horizon = now + 86_400_000
-  return activeCards(state).filter((c) => {
+  return studiableCards(state).filter((c) => {
     const p = state.progress[c.id]
     return p && p.stage !== 'new' && p.due > now && p.due <= horizon
   }).length

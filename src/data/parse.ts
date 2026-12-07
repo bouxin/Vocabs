@@ -14,6 +14,22 @@ export interface AflEntry {
   ftw: number
 }
 
+export interface NgslEntry {
+  term: string
+  rank: number
+  freqPerMillion: number
+  /** The published list's own learner definition. */
+  definition: string
+}
+
+export interface BslEntry {
+  term: string
+  rank: number
+  /** 1, 2 or 3 — the list's own frequency bands. */
+  band: number
+  freqPerMillion: number
+}
+
 export interface NoteEntry {
   deck: DeckId
   term: string
@@ -67,6 +83,25 @@ export function parseAfl(raw: string): AflEntry[] {
       ftw: Number(ftw) || 0,
     }
   })
+}
+
+export function parseNgsl(raw: string): NgslEntry[] {
+  return rows(raw, 4).map(([, term, rank, freq, ...rest]) => ({
+    term,
+    rank: Number(rank) || 0,
+    freqPerMillion: Number(freq) || 0,
+    // A definition may itself contain a pipe-free comma; rejoin defensively.
+    definition: rest.join(' ').trim(),
+  }))
+}
+
+export function parseBsl(raw: string): BslEntry[] {
+  return rows(raw, 4).map(([, term, rank, band, freq]) => ({
+    term,
+    rank: Number(rank) || 0,
+    band: Number(band) || 0,
+    freqPerMillion: Number(freq) || 0,
+  }))
 }
 
 export function parseIpa(raw: string): Record<string, string> {

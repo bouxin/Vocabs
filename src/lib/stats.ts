@@ -9,9 +9,17 @@ export interface DeckStats {
   seen: number
   remembered: number
   mature: number
+  /** Marked already known while sifting. */
+  known: number
+  /** Still to be judged: not known, not started. */
+  unsifted: number
+  /** known + remembered, as a share of the deck. */
+  coverage: number
 }
 
 export interface Totals {
+  /** Cards marked known while sifting, across the active decks. */
+  known: number
   /** Cards that have graduated out of learning — the headline "remembered" number. */
   remembered: number
   mature: number
@@ -47,7 +55,7 @@ export function computeTotals(state: AppState): Totals {
   const lapses = entries.reduce((n, p) => n + p.lapses, 0)
   const today = state.log.find((d) => d.date === todayKey())
 
-  const decks: DeckStats[] = (['ACL', 'AFL'] as DeckId[]).map((deck) => {
+  const decks: DeckStats[] = (['ACL', 'AFL', 'NGSL', 'BSL'] as DeckId[]).map((deck) => {
     const cards = pool.filter((c) => c.deck === deck)
     let seen = 0
     let rem = 0
@@ -59,10 +67,24 @@ export function computeTotals(state: AppState): Totals {
       if (isRemembered(p)) rem += 1
       if (isMature(p)) mat += 1
     }
-    return { deck, total: cards.length, seen, remembered: rem, mature: mat }
+    const known = cards.filter((c) => state.sifted[c.id] === 'known').length
+    return {
+      deck,
+      total: cards.length,
+      seen,
+      remembered: rem,
+      mature: mat,
+      known,
+      unsifted: cards.filter((c) => {
+        const p = state.progress[c.id]
+        return !state.sifted[c.id] && (!p || p.stage === 'new')
+      }).length,
+      coverage: cards.length ? Math.round(((known + rem) / cards.length) * 100) : 0,
+    }
   })
 
   return {
+    known: pool.filter((c) => state.sifted[c.id] === 'known').length,
     remembered,
     mature,
     learning,

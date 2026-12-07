@@ -969,3 +969,66 @@ input[type='range'] {
   color: var(--faint);
   font-weight: 600;
 }
+
+/* ---------- sifting ---------- */
+
+.sift-actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.sift-actions .btn {
+  min-height: 68px;
+  flex-direction: column;
+  gap: 2px;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.sift-actions .btn small {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--faint);
+}
+
+.sift-known {
+  color: var(--good);
+  border-color: color-mix(in srgb, var(--good) 40%, var(--line));
+  background: color-mix(in srgb, var(--good) 10%, var(--bg-elev));
+}
+
+.sift-unknown {
+  color: var(--accent);
+  border-color: color-mix(in srgb, var(--accent) 40%, var(--line));
+  background: color-mix(in srgb, var(--accent) 10%, var(--bg-elev));
+}
+
+.pill.ngsl {
+  color: var(--good);
+  border-color: color-mix(in srgb, var(--good) 35%, transparent);
+  background: color-mix(in srgb, var(--good) 12%, transparent);
+}
+
+.pill.bsl {
+  color: var(--warn);
+  border-color: color-mix(in srgb, var(--warn) 35%, transparent);
+  background: color-mix(in srgb, var(--warn) 14%, transparent);
+}
+
+/* A sift backlog is normal, not urgent: it should not read as an alarm. */
+.tab .badge.badge-quiet {
+  background: var(--bg-elev-2);
+  color: var(--muted);
+  border: 1px solid var(--line);
+  transform: translate(22px, -14px);
+}
+
+/* Coverage bar: what is learned, then what was already known. */
+.progress-fill.known {
+  background: color-mix(in srgb, var(--good) 55%, transparent);
+}
+
+.state-dot.known {
+  background: color-mix(in srgb, var(--good) 55%, transparent);
+}

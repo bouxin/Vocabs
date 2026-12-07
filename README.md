@@ -1,10 +1,39 @@
 # Vocabs
 
-A mobile-first H5 flashcard app for the complete **Academic Collocation List (ACL)**
-and **Academic Formulas List (AFL)** — Anki-style spaced repetition, example
-sentences, audio pronunciation, and progress remembered on the device.
+A mobile-first H5 flashcard app for four published vocabulary lists — the
+**Academic Collocation List (ACL)**, **Academic Formulas List (AFL)**,
+**New General Service List (NGSL)** and **Business Service List (BSL)** —
+with Anki-style spaced repetition, sifting to find what you do not yet know,
+example sentences, IPA, audio, and progress remembered on the device.
 
 TypeScript + React + Vite. No backend, no account, no network calls at runtime.
+
+## The four lists
+
+| Deck | Cards | What it is |
+| --- | --- | --- |
+| ACL | 2,537 | Academic collocations — the word pairs academic writers use together |
+| AFL | 683 | Academic formulas — recurrent phrases that signal moves in academic prose |
+| NGSL | 2,809 | The core words covering most general English, with the list's own definitions |
+| BSL | 1,744 | Business words that, with the NGSL, cover most business English |
+
+NGSL and BSL do not overlap at all: they are designed to be learned together.
+
+## Sifting — finding the gaps
+
+Most of the NGSL is already known to anyone past beginner level, so dropping
+2,809 words into a study queue would bury the words that actually matter.
+
+**Sift** is a separate flow for that. It shows one word with its IPA and audio
+and asks only whether you know it. *I know it* marks the word covered and it
+never enters the study queue; *Learn it* sends it to the queue as a normal new
+card. Words come most frequent first, and `Know all above #N` clears everything
+more frequent than the current word in one go.
+
+Sifting never schedules anything and does not touch the daily new-card
+allowance. Both verdicts are recorded, so a word is never offered twice. Deck
+progress is reported as **coverage** — known plus learned — which is the number
+that answers "how much of this list do I have?".
 
 ## What it does
 
@@ -134,10 +163,16 @@ was being split in two), and four typos (`alternative interpretion`,
 `use (the) concept concept`, `use (the) data data`, `make(a) judgement`) are fixed
 through a small `SOURCE_FIXES` map.
 
-The two list files are generated:
+The list files are generated. ACL and AFL:
 
 ```bash
 python3 scripts/import-lists.py acl.html afl.html
+```
+
+NGSL and BSL, from the official downloads:
+
+```bash
+python3 scripts/import-wordlists.py <folder holding the NGSL and BSL files>
 ```
 
 ## Layout
@@ -165,7 +200,10 @@ scripts/     import-lists.py   regenerates the two list files
 ## Notes
 
 - **Sources.** The Academic Collocation List is Ackermann & Chen's list, published by
-  Pearson; the Academic Formulas List is Simpson-Vlach & Ellis (2010). Both were read
+  Pearson; the Academic Formulas List is Simpson-Vlach & Ellis (2010). The NGSL and
+  BSL are by Browne, Culligan & Phillips, from the
+  [New General Service List Project](https://www.newgeneralservicelist.com/), used
+  under **CC BY-SA 4.0**; the NGSL definitions are the list's own. Both were read
   from the [EAP Foundation](https://www.eapfoundation.com/vocab/academic/acl/) pages,
   which publish them in full. The meanings and example sentences in `notes.ts` are
   written for this app.

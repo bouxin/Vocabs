@@ -1,9 +1,9 @@
-export type DeckId = 'ACL' | 'AFL'
+export type DeckId = 'ACL' | 'AFL' | 'NGSL' | 'BSL'
 
 /** The AFL ships as three sublists; the ACL is one list. */
 export type AflSub = 'core' | 'written' | 'spoken'
 
-/** One studiable item: an academic collocation or an academic formula. */
+/** One studiable item: a single word, an academic collocation or a formula. */
 export interface Card {
   /**
    * Stable id, derived from the phrase itself (acl-raise-a-question), so
@@ -25,6 +25,12 @@ export interface Card {
   freqSpeech?: number
   freqWriting?: number
   ftw?: number
+  /** NGSL and BSL: how often the word occurs per million words. */
+  freqPerMillion?: number
+  /** BSL: which of the list's three frequency bands the word sits in. */
+  band?: number
+  /** True for a one-word card, which is studied and sifted differently. */
+  isWord?: boolean
   /** From notes.ts, where one has been written: pattern, gloss, examples. */
   pattern?: string
   meaning?: string
@@ -56,6 +62,8 @@ export interface CardProgress {
 
 export type Grade = 'again' | 'hard' | 'good' | 'easy'
 
+export type SiftVerdict = 'known' | 'learn'
+
 export interface DayLog {
   /** Local date key, YYYY-MM-DD. */
   date: string
@@ -80,6 +88,13 @@ export interface Settings {
 export interface AppState {
   version: number
   progress: Record<string, CardProgress>
+  /**
+   * What sifting decided about a card, keyed by card id.
+   *   'known' — already known: never enters the study queue, counts as covered.
+   *   'learn' — a gap: left to the normal queue to introduce.
+   * Both are recorded, so a judged card is not offered for sifting again.
+   */
+  sifted: Record<string, SiftVerdict>
   log: DayLog[]
   settings: Settings
   /** Local date key of the last day new cards were introduced. */
