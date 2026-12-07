@@ -6,8 +6,15 @@
 //     to the version it first saw.
 //   - Everything else under /assets/ is content-hashed by Vite, so a given URL
 //     never changes contents and cache-first is both safe and fastest.
-const CACHE = 'vocabs-v2'
-const SHELL = ['./', './index.html', './manifest.webmanifest', './icon.svg']
+const CACHE = 'vocabs-v3'
+const SHELL = [
+  './',
+  './index.html',
+  './manifest.webmanifest',
+  './icon.svg',
+  './icon-512.png',
+  './apple-touch-icon.png',
+]
 
 self.addEventListener('install', (e) => {
   e.waitUntil(
