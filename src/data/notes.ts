@@ -3550,6 +3550,309 @@ profitable|adjective|making more money than it costs|The division became profita
 breach|noun|the breaking of a contract, rule or duty|The supplier was in breach of contract.|A data breach exposed customer records.
 subsidy|noun|money a government pays to keep a price low or support an industry|The subsidy was withdrawn in 2019.|Farm subsidies distort world prices.
 auditor|noun|an accountant who independently checks a company's accounts|The auditors refused to sign off the accounts.|External auditors are rotated every five years.
+#deck NGSL
+fact|noun||The fact remains that the deadline was missed.|She checked her facts before publishing.
+however|adverb||The plan is sound. However, it is expensive.|However hard he tried, the engine would not start.
+area|noun||This area of the city floods every winter.|She works in a specialist area of medicine.
+provide|verb||The hotel provides towels and soap.|Funding was provided by the council.
+name|noun||Write your name at the top of the form.|I have forgotten the name of the street.
+read|verb||She read the contract twice before signing.|He reads two newspapers a day.
+friend|noun||She is staying with a friend in Leeds.|They have been friends since school.
+month|noun||The repairs took three months.|Rent is due at the start of each month.
+large|adjective||A large crowd gathered outside.|The flat has a large kitchen.
+business|noun||He runs a small printing business.|She is in London on business.
+without|preposition||He left without saying goodbye.|You cannot enter without a pass.
+information|noun||The leaflet gives information about opening hours.|We need more information before deciding.
+open|verb||The shop opens at eight.|She opened the letter carefully.
+order|verb||I ordered the parts last Tuesday.|He ordered the fish.
+government|noun||The government announced new spending limits.|She works for a government department.
+word|noun||I could not understand a word he said.|Choose your words carefully.
+issue|noun||Funding is the main issue facing the service.|The committee discussed three issues.
+market|noun||She buys vegetables at the market.|The company entered the Japanese market.
+pay|verb||I paid the bill online.|She pays rent on the first of the month.
+build|verb||They are building a new school.|The house was built in 1890.
+hold|verb||Hold the ladder while I climb.|The bottle holds two litres.
+service|noun||The bus service runs every ten minutes.|The car is due for a service.
+against|preposition||She leaned the bicycle against the wall.|Two members voted against the proposal.
+believe|verb||I believe she is still in Paris.|He did not believe a word of it.
+second|adjective||This is her second attempt.|The second floor is being refurbished.
+though|conjunction||Though it was raining, we walked.|It is expensive. It works well, though.
+yes|adverb||Yes, I will be there by six.|She said yes without hesitating.
+love|verb||She loves her work.|They love walking in the hills.
+increase|verb||Prices increased by four per cent.|The council increased the budget for repairs.
+job|noun||She started a new job in March.|Finding a job took him six months.
+plan|noun||The plan was approved in June.|We changed our plans at the last minute.
+result|noun||The results will be published next week.|The delay was a result of bad weather.
+away|adverb||She is away until Friday.|The station is two miles away.
+example|noun||This is a good example of early printing.|Give an example to support your point.
+happen|verb||What happened to the old sign?|Accidents happen when people rush.
+offer|verb||They offered her the post.|The shop offers free delivery.
+young|adjective||A young couple bought the house.|She learned to swim when she was young.
+close|adjective||The shop is close to the station.|They are close friends.
+program|noun||The training program lasts six weeks.|She wrote a program to sort the records.
+lead|verb||This road leads to the harbour.|She led the team for five years.
+buy|verb||I bought the tickets online.|They are buying a house in the village.
+understand|verb||I do not understand the instructions.|She understands Italian but does not speak it.
+thank|verb||I thanked her for the advice.|Thank you for your help.
+far|adverb||How far is the airport?|The results are far better than expected.
+today|adverb||The report is due today.|Today is the last day to apply.
+hour|noun||The journey takes about an hour.|She works forty hours a week.
+student|noun||The students sat the exam in June.|She is a student at the local college.
+face|noun||He had a worried look on his face.|The clock face was cracked.
+hope|verb||I hope the weather improves.|She hoped for a different answer.
+idea|noun||That is a good idea.|I have no idea where he went.
+cost|noun||The cost of repairs was enormous.|Energy costs rose again this winter.
+less|determiner||We have less time than we thought.|The second route uses less fuel.
+room|noun||The room was too small for a meeting.|There is no room for another chair.
+until|preposition||The shop is closed until Monday.|Wait until the light turns green.
+reason|noun||She gave no reason for leaving.|There is every reason to be hopeful.
+form|noun||Fill in the form in black ink.|Water takes the form of ice below zero.
+spend|verb||They spend too much on advertising.|She spent the afternoon in the archive.
+head|noun||He hit his head on the shelf.|She is head of the department.
+car|noun||The car would not start this morning.|They sold the car and bought bicycles.
+learn|verb||She is learning Japanese.|I learned to drive at seventeen.
+level|noun||Water levels rose overnight.|The course is pitched at an advanced level.
+person|noun||Only one person applied.|She is a very private person.
+experience|noun||He has twenty years of experience.|It was a frightening experience.
+once|adverb||I have only been there once.|Once the glue dries, sand the surface.
+member|noun||She is a member of the committee.|Members pay a reduced rate.
+enough|determiner||We do not have enough chairs.|That is enough for today.
+bad|adjective||The weather was bad all week.|It is not a bad idea.
+city|noun||She moved to the city for work.|The city centre is closed to traffic.
+night|noun||It rained all night.|She works nights at the hospital.
+able|adjective||She was able to finish on time.|I have not been able to reach him.
+support|verb||The scheme supports families on low incomes.|Two beams support the roof.
+whether|conjunction||I do not know whether she agreed.|Ask whether the room is free.
+line|noun||Draw a line under the total.|There was a long line at the ticket office.
+present|adjective||All the members were present.|In the present climate, caution is sensible.
+side|noun||The house on the left side is empty.|Both sides accepted the compromise.
+quite|adverb||The film was quite good.|I am not quite ready.
+although|conjunction||Although it was late, she kept working.|The method works, although it is slow.
+sure|adjective||I am not sure of the date.|Make sure the door is locked.
+term|noun||The autumn term begins in September.|The term has a precise legal meaning.
+least|determiner||It costs at least fifty pounds.|That is the least of our problems.
+age|noun||Children under the age of twelve travel free.|She retired at the age of sixty.
+low|adjective||Stocks are running low.|The ceiling is too low for shelves.
+speak|verb||She speaks three languages.|May I speak to the manager?
+within|preposition||The parcel arrived within two days.|The answer lies within the report.
+process|noun||The application process takes a month.|Learning is a slow process.
+public|adjective||The meeting is open to the public.|Public spending was cut sharply.
+often|adverb||She often works at weekends.|How often does the bus run?
+train|noun||The train to York leaves at ten.|She caught the last train home.
+possible|adjective||It is possible to book online.|Come as early as possible.
+actually|adverb||The shop is actually open on Sundays.|It was cheaper than I actually expected.
+rather|adverb||The journey was rather long.|I would rather walk than wait.
+view|noun||The room has a view of the harbour.|She takes a different view of the matter.
+together|adverb||They worked together for ten years.|Glue the two halves together.
+consider|verb||The board will consider the proposal.|She is considering a move abroad.
+price|noun||The price includes delivery.|House prices fell for a third year.
+parent|noun||Her parents live in Scotland.|Parents were invited to the open evening.
+hard|adjective||The exam was harder than expected.|The ground was too hard to dig.
+party|noun||They held a party for her retirement.|The party lost its majority.
+local|adjective||The local paper covered the story.|We bought the vegetables from a local farm.
+control|verb||A thermostat controls the temperature.|She controls the department budget.
+#deck NGSL
+already|adverb||The train had already left.|She has already finished the report.
+concern|noun||Safety is our main concern.|The report raised serious concerns about staffing.
+product|noun||The company launched three new products.|Milk is a dairy product.
+lose|verb||I keep losing my keys.|The team lost by two goals.
+story|noun||She told the children a story.|The newspaper ran the story on its front page.
+almost|adverb||The tank is almost empty.|Almost everyone agreed with the plan.
+continue|verb||The road continues for another mile.|She continued working despite the noise.
+stand|verb||He stood by the window.|The building has stood here for two centuries.
+whole|adjective||She read the whole book in a day.|The whole village turned out.
+yet|adverb||The results are not ready yet.|Have you spoken to her yet?
+rate|noun||The birth rate has fallen steadily.|He drove at a dangerous rate.
+care|verb||She cares for her mother at home.|He does not care what people think.
+expect|verb||We expect the parcel on Tuesday.|She expected a better response.
+effect|noun||The medicine had an immediate effect.|The new rules take effect in April.
+sort|noun||What sort of car does she drive?|This sort of error is easy to miss.
+ever|adverb||Have you ever been to Japan?|It is the best meal I have ever eaten.
+anything|pronoun||Is there anything left in the fridge?|She did not say anything about leaving.
+cause|verb||The storm caused serious flooding.|Smoking causes lung disease.
+fall|verb||Prices fell for the third month.|She fell and broke her wrist.
+deal|noun||They struck a deal with the supplier.|It costs a great deal to maintain.
+water|noun||The water was too cold to swim in.|Boil the water before drinking it.
+send|verb||I sent the letter yesterday.|She sends her children to the village school.
+allow|verb||The rules do not allow dogs.|Allow two hours for the journey.
+soon|adverb||The repairs will be finished soon.|Come back as soon as you can.
+watch|verb||She watched the birds from the window.|Watch your step on the ice.
+base|verb||The film is based on a true story.|The company is based in Glasgow.
+probably|adverb||She will probably arrive late.|The fault is probably in the wiring.
+suggest|verb||I suggest we postpone the meeting.|The evidence suggests a different cause.
+past|noun||In the past the mill employed hundreds.|She never talks about her past.
+power|noun||The storm cut the power to the village.|Parliament has the power to amend the act.
+test|noun||She passed the driving test first time.|A blood test confirmed the diagnosis.
+visit|verb||We visited the museum on Sunday.|The inspector visits twice a year.
+center|noun||The church stands in the center of the village.|She works at a research center.
+grow|verb||The town has grown rapidly.|They grow their own vegetables.
+nothing|pronoun||There is nothing in the cupboard.|Nothing was said about the delay.
+return|verb||She returned from Italy last week.|Please return the form by Friday.
+mother|noun||Her mother taught at the school.|The mother bird fed her young.
+walk|verb||We walked along the canal.|She walks to work every morning.
+matter|noun||That is a matter for the committee.|It is no laughing matter.
+mind|noun||She has a sharp mind.|Nothing was further from my mind.
+value|noun||The painting has great sentimental value.|The value of the pound fell.
+office|noun||The office closes at six.|She was elected to office in 2019.
+record|noun||The parish records go back to 1600.|She broke the world record.
+stay|verb||We stayed at a small hotel.|Stay here until I come back.
+force|noun||The force of the wind broke the fence.|The police used force to clear the road.
+stop|verb||The bus stops outside the library.|Stop worrying about it.
+several|determiner||Several people complained.|She visited several times that year.
+light|noun||Turn the light off when you leave.|The light faded early in December.
+develop|verb||The team developed a new method.|The town developed around the harbour.
+remember|verb||I cannot remember her surname.|Remember to lock the door.
+bit|noun||There is a bit of cake left.|Wait a bit longer.
+share|noun||She owns shares in the company.|Each of us paid an equal share.
+real|adjective||The real cost is much higher.|Is that a real diamond?
+answer|noun||She gave the right answer.|There is no easy answer to this.
+sit|verb||Sit down and rest for a minute.|The house sits on a hill.
+figure|noun||The official figures are published monthly.|A figure appeared at the door.
+letter|noun||She wrote a letter of complaint.|The word has seven letters.
+decide|verb||The committee decided to postpone.|She decided against buying the flat.
+language|noun||She speaks four languages.|The language of the contract is unclear.
+subject|noun||Her favourite subject is history.|The subject of the email was unclear.
+class|noun||The class starts at nine.|She travelled first class.
+development|noun||The development of the vaccine took a year.|A housing development is planned.
+town|noun||The town has grown since the factory opened.|She drove into town for supplies.
+half|noun||Half the seats were empty.|She ate half of the cake.
+minute|noun||The journey takes twenty minutes.|Wait a minute, I am nearly ready.
+food|noun||The food at the hotel was excellent.|They ran out of food on the third day.
+break|verb||Be careful not to break the glass.|The machine broke down twice.
+clear|adjective||The instructions are clear.|The sky was clear all afternoon.
+future|noun||No one can predict the future.|Future generations will pay for this.
+either|determiner||Either route will get you there.|I have not read either book.
+ago|adverb||She left three years ago.|The mill closed long ago.
+per|preposition||The room costs eighty pounds per night.|Output rose by two per cent.
+remain|verb||Two seats remain unsold.|She remained calm throughout.
+top|noun||Write your name at the top.|They climbed to the top of the hill.
+among|preposition||The news spread among the staff.|She was among the first to arrive.
+win|verb||The team won by a single point.|She won the contract after a long bid.
+color|noun||What color is the front door?|The colors have faded in the sun.
+involve|verb||The job involves a lot of travel.|Three departments were involved.
+reach|verb||We reached the summit by noon.|Sales reached a record level.
+social|adjective||Social contact fell during the closures.|The club holds a social evening monthly.
+period|noun||The offer runs for a limited period.|This period of history is poorly documented.
+across|preposition||The bridge runs across the river.|The practice varies across the country.
+note|verb||Please note the change of address.|She noted the time in her diary.
+history|noun||He teaches history at the university.|The building has a long history.
+create|verb||The scheme created forty jobs.|She created the design from scratch.
+drive|verb||She drives to work every day.|Rising costs drove the company out of business.
+along|preposition||We walked along the beach.|Trees were planted along the road.
+type|noun||What type of fuel does it use?|Two types of error were found.
+sound|noun||The sound of the engine woke me.|She made no sound as she left.
+eye|noun||She has blue eyes.|Keep an eye on the children.
+music|noun||She studied music at college.|The music was too loud to talk over.
+game|noun||The children invented a new game.|The game was cancelled because of rain.
+political|adjective||The decision was political rather than practical.|Political parties lost members.
+free|adjective||Entry to the museum is free.|Are you free on Thursday?
+receive|verb||She received the letter this morning.|The scheme received widespread support.
+moment|noun||Wait a moment, please.|At that moment the lights went out.
+sale|noun||The sale of the house fell through.|Sales rose sharply in December.
+policy|noun||The company changed its refund policy.|Government policy shifted after the election.
+further|adjective||Further information is in the appendix.|No further action was taken.
+body|noun||Exercise is good for the body.|The body has no power to enforce its rulings.
+#deck BSL
+banker|noun|someone who works at a senior level in a bank|The bankers advising on the deal took a large fee.|Her father was a banker in Zurich.
+corruption|noun|the use of public office for private gain|The inquiry uncovered widespread corruption.|Corruption raises the cost of doing business.
+issuer|noun|the company or body that offers a security for sale|The issuer must publish a prospectus.|Credit ratings assess the issuer, not the broker.
+borrower|noun|a person or business that takes out a loan|Borrowers face higher repayments as rates rise.|The bank assesses each borrower individually.
+insurer|noun|a company that sells insurance|The insurer refused the claim.|Insurers raised premiums after the floods.
+patent|noun|a legal right to be the only one making an invention|The patent expires in 2031.|They filed a patent for the process.
+profitability|noun|how much profit a business makes relative to its size|Profitability improved after the restructuring.|The report questions the profitability of the branch network.
+debit|noun|an entry recording money taken out of an account|The debit appeared on the statement twice.|Debits are shown on the left of the ledger.
+duration|noun|the length of time something lasts|The contract has a duration of five years.|Bond duration measures sensitivity to interest rates.
+scenario|noun|one possible set of future conditions, used for planning|The worst-case scenario assumes a ten per cent fall.|Three scenarios were modelled.
+terrorism|noun|violence used for political ends|Insurance policies exclude losses from terrorism.|Terrorism risk is priced separately.
+respondent|noun|someone who answers a survey|Respondents were asked to rate the service.|Half the respondents were under thirty.
+regulatory|adjective|relating to the rules governing an industry|Regulatory approval took eighteen months.|The regulatory burden falls hardest on small firms.
+takeover|noun|one company gaining control of another|The takeover was agreed in June.|Shareholders rejected the hostile takeover.
+coefficient|noun|a number in a calculation showing how strongly two things are linked|The coefficient on income was positive and significant.|Coefficients are reported with standard errors.
+indicator|noun|a figure used to show how something is performing|Unemployment is a lagging indicator.|The dashboard tracks six key indicators.
+classify|verb|to put something into a category|Expenses are classified as fixed or variable.|The documents were classified as confidential.
+receipt|noun|a document proving a payment was made, or the act of receiving|Keep the receipt in case of a refund.|Payment is due on receipt of the invoice.
+optimal|adjective|the best possible given the constraints|The optimal order size balances storage and delivery costs.|There is no optimal solution, only trade-offs.
+nominal|adjective|in money terms before inflation is removed, or very small|Nominal wages rose but real wages fell.|The company pays a nominal rent of one pound a year.
+infrastructure|noun|the basic physical systems a country or business depends on|Investment in infrastructure was deferred.|The firm rebuilt its IT infrastructure.
+disclose|verb|to make information public as the rules require|Directors must disclose any conflict of interest.|The loan was never disclosed to shareholders.
+offset|verb|to balance one amount against another|Losses can be offset against future profits.|The gain was offset by higher costs.
+effectiveness|noun|how well something achieves its aim|The effectiveness of the campaign was never measured.|They compared the cost and effectiveness of each option.
+merchandise|noun|goods offered for sale|The merchandise is shipped from a single warehouse.|Unsold merchandise was returned to the supplier.
+bound|noun|a limit on how high or low a value can go|The upper bound of the estimate is six million.|The forecast gives bounds rather than a single figure.
+bargain|noun|an agreement between two sides, or something bought cheaply|The two sides struck a bargain.|The flat was a bargain at that price.
+conversion|noun|changing something into another form or currency|The conversion of the warehouse into flats took a year.|Currency conversion charges apply.
+statistics|noun|numerical data, or the methods used to analyse it|Official statistics understate informal work.|She teaches statistics to economists.
+stakeholder|noun|anyone affected by what an organisation does|Staff, customers and suppliers are all stakeholders.|The consultation involved every stakeholder group.
+administrative|adjective|relating to the running and paperwork of an organisation|Administrative costs were cut by a fifth.|The delay was administrative rather than technical.
+taxpayer|noun|a person or company that pays tax|The rescue cost taxpayers four billion.|Higher-rate taxpayers lose the allowance.
+alliance|noun|an agreement between organisations to work together|The airlines formed a global alliance.|The alliance collapsed after two years.
+minimize|verb|to make something as small as possible|The design minimizes waste.|Hedging minimizes exposure to currency swings.
+flexibility|noun|the ability to adapt to changing conditions|Short contracts give the firm flexibility.|Staff asked for more flexibility over hours.
+debtor|noun|a person or business that owes money|The debtor defaulted on the final payment.|Debtor balances are reviewed monthly.
+liable|adjective|legally responsible for something|Directors can be held personally liable.|The company is liable for the repair costs.
+authorize|verb|to give official permission for something|Only the board can authorize spending above that limit.|The payment was never authorized.
+parameter|noun|a value that sets how a model or system behaves|The model has two free parameters.|The funder set the parameters of the review.
+integration|noun|the joining of separate parts into one system|Integration of the two IT systems took three years.|Vertical integration gave the firm control of supply.
+scandal|noun|an event involving wrongdoing that becomes public|The accounting scandal destroyed the firm.|Shares fell twenty per cent after the scandal broke.
+interval|noun|a range between two values, or the gap between events|The confidence interval is wide.|Readings were taken at five-minute intervals.
+defer|verb|to put off a payment or decision until later|The company deferred the dividend.|Tax on the gain can be deferred.
+carrier|noun|a company that transports goods or passengers|The carrier lost the consignment.|Low-cost carriers reshaped short-haul travel.
+worldwide|adjective|happening across the whole world|The firm has forty worldwide offices.|Worldwide sales exceeded a billion.
+payoff|noun|the return produced by an investment or decision|The payoff from the research came a decade later.|The payoff matrix shows each player's return.
+ethical|adjective|relating to right and wrong conduct|The fund applies ethical criteria to its holdings.|The practice is legal but not ethical.
+publicly|adverb|openly, or by being listed on a stock market|The company has been publicly traded since 1998.|She publicly criticised the decision.
+bonus|noun|an extra payment on top of normal pay|Bonuses were capped after the crisis.|Staff received a bonus for hitting the target.
+governance|noun|the system by which an organisation is directed and controlled|Weak governance allowed the losses to build up.|The code sets out governance standards.
+contractor|noun|a person or firm hired to do work under contract|The contractor finished three weeks late.|Half the workforce are contractors.
+marketer|noun|someone whose job is to promote and sell products|Marketers target younger buyers.|The marketer commissioned a consumer survey.
+benchmark|noun|a standard that performance is measured against|The fund failed to beat its benchmark.|Industry benchmarks are published annually.
+rebel|noun|someone who opposes the people in authority|Rebel shareholders voted against the pay package.|The rebels controlled the northern province.
+statute|noun|a written law passed by a parliament|The duty is set out in statute.|No statute covers this situation.
+restructure|verb|to reorganise a company or its debts|The group restructured after the loss.|Creditors agreed to restructure the loan.
+residual|adjective|left over after the main part is taken|The residual value of the lease is small.|Residual risk remains after hedging.
+bubble|noun|a period when prices rise far above real value|The housing bubble burst in 2008.|Investors argued about whether it was a bubble.
+arbitrage|noun|profiting from a price difference between two markets|Arbitrage closes the gap between the two prices.|The desk made its money on arbitrage.
+acceptance|noun|agreeing to an offer, which makes a contract binding|Acceptance of the offer must be in writing.|The terms gained wide acceptance in the industry.
+expertise|noun|specialist knowledge or skill|The firm lacks expertise in this market.|Outside expertise was brought in.
+execute|verb|to carry out a trade, order or plan|The order was executed at the opening price.|The strategy was sound but poorly executed.
+airport|noun|a place where aircraft take off and land|The airport handles ten million passengers a year.|Airport charges rose again.
+warranty|noun|a promise to repair or replace faulty goods|The warranty covers parts and labour for two years.|The fault is outside the warranty period.
+query|noun|a question, or a request for data from a database|She raised a query about the invoice.|The query returns every record since 2010.
+deem|verb|to judge or treat something as being so|The payment was deemed income for tax purposes.|Any delay is deemed a breach.
+dynamic|adjective|constantly changing, or relating to change over time|The market is highly dynamic.|A dynamic model tracks the economy over time.
+defendant|noun|the person or company being sued or prosecuted|The defendant denied the charge.|Costs were awarded against the defendant.
+statistical|adjective|based on the analysis of numerical data|The difference was not statistically significant.|Statistical methods are set out in the appendix.
+matrix|noun|a table of numbers arranged in rows and columns|The payoff matrix sets out each outcome.|The data were stored as a matrix.
+graph|noun|a diagram showing how values relate to each other|The graph shows sales by quarter.|Plot the results on a graph.
+allowance|noun|an amount of money or tax relief granted for a purpose|The personal allowance was frozen.|Staff receive a travel allowance.
+commerce|noun|the buying and selling of goods on a large scale|Electronic commerce transformed retailing.|The chamber of commerce opposed the plan.
+assignment|noun|a task given to someone, or the transfer of a right|She was given a six-month assignment in Brazil.|Assignment of the lease requires consent.
+enforce|verb|to make people obey a rule or contract|The regulator has no power to enforce the code.|The clause is difficult to enforce.
+emission|noun|a gas or substance released into the air|Emissions fell after the plant closed.|The firm must report its carbon emissions.
+workforce|noun|all the people who work for an organisation|The workforce was cut by a third.|A skilled workforce attracts investment.
+founder|noun|the person who started a company|The founder still owns a quarter of the shares.|Both founders left after the sale.
+replacement|noun|a person or thing that takes the place of another|The replacement part arrived the next day.|They advertised for a replacement.
+warrant|noun|a right to buy shares at a set price in the future|The bonds were issued with warrants attached.|The warrants expire in five years.
+tenant|noun|someone who rents property from a landlord|The tenant gave a month's notice.|Commercial tenants pay a service charge.
+telecom|noun|the business of telephone and data communication|Telecom firms invested heavily in fibre.|The telecom market was deregulated in the 1990s.
+accumulate|verb|to build up gradually over time|Interest accumulates on the unpaid balance.|The firm accumulated large reserves.
+diversify|verb|to spread activity or investment across different areas|The group diversified into insurance.|Diversifying the portfolio reduces risk.
+feedback|noun|comments on how well something is working|Customer feedback shaped the redesign.|Feedback from staff was largely negative.
+behalf|noun|used in "on behalf of", meaning acting for someone else|She signed on behalf of the company.|The claim was brought on behalf of the tenants.
+exploit|verb|to make full use of a resource, or to treat unfairly|The firm exploited a gap in the market.|Migrant workers were exploited by labour agencies.
+diagram|noun|a drawing that explains how something works|The diagram shows the flow of funds.|A simple diagram would make this clearer.
+referendum|noun|a direct public vote on a single question|The referendum was held in June.|The result of the referendum unsettled markets.
+indirect|adjective|not direct, especially costs or taxes not tied to one product|Indirect costs are allocated by floor space.|VAT is an indirect tax.
+treaty|noun|a formal agreement between countries|The treaty was ratified in 1998.|Trade is governed by a bilateral treaty.
+auction|noun|a sale where buyers bid against each other|The spectrum was sold at auction.|The painting went to auction in May.
+sophisticate|verb|to make something more advanced or refined|The model has been sophisticated over several versions.|Sophisticated investors face fewer restrictions.
+multi|prefix|many, used in front of a word|The group is a multi-national employer.|They signed a multi-year contract.
+businessman|noun|a man who works in business, especially at a senior level|The businessman bought a stake in the club.|Local businessmen funded the restoration.
+assembly|noun|an elected body, or the putting together of parts|The regional assembly debated the bill.|Final assembly takes place in Poland.
+costly|adjective|expensive, especially in relation to the benefit|The error proved costly.|Litigation is costly and slow.
+commonly|adverb|often, by most people|The term is commonly used in accounting.|Such clauses are commonly found in leases.
+superior|adjective|better than something else in quality|The newer model gives superior performance.|She reported the matter to a superior officer.
+taxation|noun|the system by which a government raises money through taxes|Taxation of digital firms remains contested.|The reform simplified personal taxation.
 `
 
 export const NOTES = parseNotes(RAW)
