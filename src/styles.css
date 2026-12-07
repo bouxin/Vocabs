@@ -406,6 +406,12 @@ button {
   transform: translateX(18px);
 }
 
+/* The last deck left on: shown as held rather than as a tap that does nothing. */
+.switch:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
 /* ---------- study ---------- */
 
 .study {

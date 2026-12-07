@@ -75,8 +75,10 @@ export function useStore(): Store {
   const toggleDeck = useCallback((deck: DeckId) => {
     setState((prev) => {
       const decks = { ...prev.settings.decks, [deck]: !prev.settings.decks[deck] }
-      // Never leave both decks off — there would be nothing to study.
-      if (!decks.ACL && !decks.AFL) return prev
+      // Never leave every deck off — there would be nothing to study or sift.
+      // This counts all four lists: an earlier version only checked ACL and
+      // AFL, which silently refused to switch ACL off once AFL was off.
+      if (!Object.values(decks).some(Boolean)) return prev
       return { ...prev, settings: { ...prev.settings, decks } }
     })
   }, [])

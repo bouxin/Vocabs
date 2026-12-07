@@ -17,6 +17,9 @@ export function HomeView({ store, onStudy, onSift }: Props) {
   const toSift = siftQueue(state).length
   const pctRemembered = totals.total ? (totals.remembered / totals.total) * 100 : 0
   const pctLearning = totals.total ? (totals.learning / totals.total) * 100 : 0
+  // One deck has to stay on, so its switch is disabled rather than silently
+  // refusing the tap. Any other combination of the four is allowed.
+  const onCount = DECKS.filter((d) => state.settings.decks[d.id]).length
 
   return (
     <div>
@@ -81,6 +84,7 @@ export function HomeView({ store, onStudy, onSift }: Props) {
       {DECKS.map((deck) => {
         const s = totals.decks.find((d) => d.deck === deck.id)!
         const on = state.settings.decks[deck.id]
+        const locked = on && onCount === 1
         return (
           <div className="card deck-card" key={deck.id}>
             <div className="deck-body">
@@ -128,7 +132,13 @@ export function HomeView({ store, onStudy, onSift }: Props) {
               className="switch"
               data-on={on}
               onClick={() => toggleDeck(deck.id)}
-              aria-label={`${on ? 'Disable' : 'Enable'} the ${deck.name} deck`}
+              disabled={locked}
+              title={locked ? 'At least one deck has to stay on' : undefined}
+              aria-label={
+                locked
+                  ? `${deck.name} is the only deck on and cannot be disabled`
+                  : `${on ? 'Disable' : 'Enable'} the ${deck.name} deck`
+              }
               aria-pressed={on}
             >
               <i />
